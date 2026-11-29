@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-11-29",
+      "headline": "Rząd spróbuje odrzucić weto w sprawie podatków",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "bezpieczenstwo-2",
+          "title": "Ukraiński laser po raz pierwszy zestrzelił drona odrzutowego"
+        }
+      ],
+      "facts": [
+        "Warkocz komety zawsze odwraca się od Słońca",
+        "Róg narwala to tak naprawdę ząb",
+        "Polski hymn powstał we Włoszech"
+      ],
+      "concept": "Antropomorfizacja"
+    },
+    {
       "date": "2026-11-28",
       "headline": "Weto prezydenta: bez zmian w PIT i CIT",
       "threads": [

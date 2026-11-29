@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-29",
+  "file": "2026-11-29.mp3",
+  "url": "audio/2026-11-29.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-11-29.mp3",
+  "voice": "pl_PL-gosia-medium",
+  "voiceId": "gosia",
+  "hash": "fb5389892ee34e02",
+  "duration": 854.25,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 14.15
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Rząd spróbuje odrzucić weto w sprawie podatków",
+      "start": 14.85,
+      "end": 48.19
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Marsz kobiet pod Pałac Prezydencki",
+      "start": 48.89,
+      "end": 85.93
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Człon chińskiej rakiety wróci do atmosfery. POLSA: raczej nie nad Polską",
+      "start": 86.63,
+      "end": 125
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Na Lotnisku Chopina bez wyjmowania płynów i elektroniki",
+      "start": 125.7,
+      "end": 156.99
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Norwid odrobił straty i pokonał ZAKSĘ",
+      "start": 157.69,
+      "end": 187.43
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Hiszpanie wybierają nowy parlament",
+      "start": 188.63,
+      "end": 217.65
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Wybuch przy szkole w Afganistanie. Większość ofiar to dzieci",
+      "start": 218.35,
+      "end": 250.74
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Naloty w Mjanmie, m.in. na wesele",
+      "start": 251.44,
+      "end": 279.93
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Australia: Partia Pracy traci władzę w Wiktorii",
+      "start": 280.63,
+      "end": 312.28
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Izraelski atak na klinikę Lekarzy bez Granic w Gazie",
+      "start": 312.98,
+      "end": 351.74
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "IISS: Polska drugim najczęstszym celem rosyjskiego sabotażu",
+      "start": 352.94,
+      "end": 396.93
+    },
+    {
+      "id": "bezpieczenstwo-2",
+      "chapter": "tematy",
+      "label": "Ukraiński laser po raz pierwszy zestrzelił drona odrzutowego",
+      "start": 397.63,
+      "end": 431.4
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "CrowdStrike kupi Zscaler za 44 mld dolarów",
+      "start": 432.1,
+      "end": 471.68
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "SAP może zwolnić 10 tys. osób, stawiając na AI",
+      "start": 472.38,
+      "end": 508.99
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "Krótkie, częste spacery lepiej stabilizują cukier",
+      "start": 509.69,
+      "end": 540.28
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "Netflix pokazuje w kinach nowy film Finchera o Cliffie Boothu",
+      "start": 540.98,
+      "end": 577.18
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Róg narwala to tak naprawdę ząb",
+      "start": 578.38,
+      "end": 600.14
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Polski hymn powstał we Włoszech",
+      "start": 600.84,
+      "end": 625.92
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Warkocz komety zawsze odwraca się od Słońca",
+      "start": 626.62,
+      "end": 652.9
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1830: Wybucha powstanie listopadowe",
+      "start": 654.1,
+      "end": 685.05
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1860: „Boże, coś Polskę” w kościele Karmelitów",
+      "start": 685.75,
+      "end": 704.53
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1947: ONZ przyjmuje plan podziału Palestyny",
+      "start": 705.23,
+      "end": 733.04
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Antropomorfizacja",
+      "start": 734.24,
+      "end": 779.42
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Solaris: Obcy umysł, którego nie da się zrozumieć",
+      "start": 780.62,
+      "end": 836.66
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 837.86,
+      "end": 853.75
+    }
+  ]
+}

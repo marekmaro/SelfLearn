@@ -3,6 +3,7 @@
   "framework": null,
   "buildCommand": "node scripts/validate.mjs && node scripts/build-site.mjs",
   "outputDirectory": "public",
+  "ignoreCommand": "[ \"$VERCEL_GIT_COMMIT_REF\" != \"main\" ]",
   "headers": [
     {
       "source": "/(.*)",

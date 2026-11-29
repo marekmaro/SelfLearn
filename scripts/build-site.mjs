@@ -9,7 +9,9 @@ const OUT = 'public';
 const STAGE = 'public.next';
 const PREVIOUS = 'public.previous';
 const FILES = ['index.html', 'manifest.webmanifest', 'sw.js', 'src', 'assets', 'content'];
-const AUDIO_DAYS = 10;
+// Każde wdrożenie na Vercelu przechowuje własną kopię nagrań (ok. 3,5 MB na lektora i dzień),
+// więc liczba dni wprost przekłada się na zajętość „Deployment Storage”.
+const AUDIO_DAYS = 5;
 
 if (existsSync(PREVIOUS)) {
   if (existsSync(OUT)) rmSync(PREVIOUS, { recursive: true, force: true });

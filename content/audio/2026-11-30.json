@@ -1,0 +1,194 @@
+{
+  "date": "2026-11-30",
+  "file": "2026-11-30.mp3",
+  "url": "audio/2026-11-30.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-11-30.mp3",
+  "voice": "pl_PL-gosia-medium",
+  "voiceId": "gosia",
+  "hash": "b7ff4e46645377ba",
+  "duration": 812.61,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 14.53
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Protest pod Trybunałem może trwać do 5 stycznia",
+      "start": 15.23,
+      "end": 41.85
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Medale za długoletnie pożycie czekają na decyzję prezydenta",
+      "start": 42.55,
+      "end": 68.36
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Srogi mróz na koniec listopada. W Zakopanem -15,7 stopnia",
+      "start": 69.06,
+      "end": 99.01
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "„Ksiądz z osiedla” z suspensą i wydalony z domu zakonnego",
+      "start": 99.71,
+      "end": 137.19
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Kumulacja w Lotto rozbita. Ponad 27 mln zł",
+      "start": 137.89,
+      "end": 157.58
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Prawica wygrywa w Hiszpanii. Sánchez uznaje porażkę",
+      "start": 158.78,
+      "end": 203.91
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Zełenski gotów na rozejm wzdłuż linii frontu",
+      "start": 204.61,
+      "end": 238.72
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Mjanma: ponad 70 cywilów zabitych w nalotach w trzy dni",
+      "start": 239.42,
+      "end": 263.89
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Starcia w Bangladeszu przed powrotem Hasiny",
+      "start": 264.59,
+      "end": 286.59
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Antonelli wygrywa GP Kataru",
+      "start": 287.29,
+      "end": 317.51
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Nawrocki rozmawiał z Trumpem o wojskach USA w Polsce",
+      "start": 318.71,
+      "end": 355.01
+    },
+    {
+      "id": "bezpieczenstwo-2",
+      "chapter": "tematy",
+      "label": "Polskie myśliwce poderwane, alert RCB na wschodzie",
+      "start": 355.71,
+      "end": 385.31
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "Panele słoneczne nad winnicami ratują smak wina",
+      "start": 386.01,
+      "end": 425.61
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Republikanin Fitzpatrick: bez globalnych zasad AI świat będzie w niebezpieczeństwie",
+      "start": 426.31,
+      "end": 466
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "Nieregularny sen może obciążać serce",
+      "start": 466.7,
+      "end": 503.23
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "„Hexed” Disneya rozczarowuje w Święto Dziękczynienia",
+      "start": 503.93,
+      "end": 541.21
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Eksperyment, w którym kropla spada co kilka lat",
+      "start": 542.41,
+      "end": 578.55
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Płetwal błękitny to największe zwierzę w historii",
+      "start": 579.25,
+      "end": 607.96
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Trochę stresu pomaga, za dużo szkodzi",
+      "start": 608.66,
+      "end": 638.75
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1808: Szarża pod Somosierrą",
+      "start": 639.95,
+      "end": 653.28
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1988: Debata Wałęsa–Miodowicz",
+      "start": 653.98,
+      "end": 671.37
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "2016: Pierwsza kobieta dowódcą okrętu",
+      "start": 672.07,
+      "end": 687.32
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Efekt nadmiernej pewności siebie",
+      "start": 688.52,
+      "end": 738.51
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Solaris: Nauka, która wszystko opisuje, ale niczego nie rozumie",
+      "start": 739.71,
+      "end": 795.82
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 797.02,
+      "end": 812.11
+    }
+  ]
+}

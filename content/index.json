@@ -1,6 +1,28 @@
 {
   "editions": [
     {
+      "date": "2026-11-30",
+      "headline": "Protest pod Trybunałem może trwać do 5 stycznia",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-2",
+          "title": "Zełenski gotów na rozejm wzdłuż linii frontu"
+        },
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "bezpieczenstwo-2",
+          "title": "Polskie myśliwce poderwane, alert RCB na wschodzie"
+        }
+      ],
+      "facts": [
+        "Eksperyment, w którym kropla spada co kilka lat",
+        "Płetwal błękitny to największe zwierzę w historii",
+        "Trochę stresu pomaga, za dużo szkodzi"
+      ],
+      "concept": "Efekt nadmiernej pewności siebie"
+    },
+    {
       "date": "2026-11-29",
       "headline": "Rząd spróbuje odrzucić weto w sprawie podatków",
       "threads": [

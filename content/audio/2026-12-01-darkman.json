@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-01",
+  "file": "2026-12-01-darkman.mp3",
+  "url": "audio/2026-12-01-darkman.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-01-darkman.mp3",
+  "voice": "pl_PL-darkman-medium",
+  "voiceId": "darkman",
+  "hash": "d50ef958df11f2af",
+  "duration": 876.9,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 16.02
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Prezydent wetuje ustawy liberalizujące prawo aborcyjne",
+      "start": 16.72,
+      "end": 60.65
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Weto wobec ustawy praworządnościowej",
+      "start": 61.35,
+      "end": 97.38
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Inflacja spadła do 3,1 proc.",
+      "start": 98.08,
+      "end": 134.18
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Szkoły ćwiczą reakcję na alarm przed atakiem z powietrza",
+      "start": 134.88,
+      "end": 169
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Atak w gdańskim hotelu. Pięć osób zatrzymanych",
+      "start": 169.7,
+      "end": 195.12
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Duterte nie przyznaje się do winy przed MTK",
+      "start": 196.32,
+      "end": 243.49
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Sąd apelacyjny utrzymał wyrok 5 lat więzienia dla Sarkozy'ego",
+      "start": 244.19,
+      "end": 276.25
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Sánchez rezygnuje z kierowania socjalistami",
+      "start": 276.95,
+      "end": 306.22
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Kim Dzong Un z pierwszą wizytą państwową w Chinach",
+      "start": 306.92,
+      "end": 343.15
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Los Angeles szykuje się na silną burzę",
+      "start": 343.85,
+      "end": 378.97
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Niemcy wydadzą Polsce podejrzanych o podpalenie stacji Starlink",
+      "start": 380.17,
+      "end": 412.93
+    },
+    {
+      "id": "bezpieczenstwo-2",
+      "chapter": "tematy",
+      "label": "Polska nie sięgnie po drugą turę pożyczek SAFE",
+      "start": 413.63,
+      "end": 452.18
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "USA zamykają furtkę dla chińskich firm do chipów Nvidii",
+      "start": 452.88,
+      "end": 492.04
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Europa ma 12–18 miesięcy, by nadrobić dystans w AI",
+      "start": 492.74,
+      "end": 544.07
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "Ebola w Kongu zabiła już ponad 6 tys. osób",
+      "start": 544.77,
+      "end": 581.75
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "„Wśród nocnej ciszy” najlepszym polskim serialem roku",
+      "start": 582.45,
+      "end": 617.42
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Z grama złota zrobisz arkusz o powierzchni metra kwadratowego",
+      "start": 618.62,
+      "end": 641
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Bobrza tama długa na ponad 700 metrów",
+      "start": 641.7,
+      "end": 670.46
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Słońce to prawie cała masa Układu Słonecznego",
+      "start": 671.16,
+      "end": 701.9
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1916: Legiony Polskie wkraczają do Warszawy",
+      "start": 703.1,
+      "end": 722.52
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1944: Pierwsza Polska Kronika Filmowa",
+      "start": 723.22,
+      "end": 735.22
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "2014: Donald Tusk na czele Rady Europejskiej",
+      "start": 735.92,
+      "end": 747.61
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Efekt świeżego startu",
+      "start": 748.81,
+      "end": 801.84
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Solaris: Przeszłość, która wraca jako gość",
+      "start": 803.04,
+      "end": 860.14
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 861.34,
+      "end": 876.4
+    }
+  ]
+}

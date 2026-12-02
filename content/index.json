@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-12-02",
+      "headline": "Sejm ponownie zagłosuje nad dwukadencyjnością wójtów i burmistrzów",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-1",
+          "title": "Zmasowany atak rakietowy na Kijów, co najmniej 5 zabitych"
+        }
+      ],
+      "facts": [
+        "Kiwi znosi jajo ważące nawet jedną czwartą jej masy",
+        "Księżyc Marsa Fobos powoli spada na planetę",
+        "Rzep wymyślono po spacerze z psem"
+      ],
+      "concept": "Dysonans poznawczy"
+    },
+    {
       "date": "2026-12-01",
       "headline": "Prezydent wetuje ustawy liberalizujące prawo aborcyjne",
       "facts": [

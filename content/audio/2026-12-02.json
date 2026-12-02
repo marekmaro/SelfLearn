@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-02",
+  "file": "2026-12-02.mp3",
+  "url": "audio/2026-12-02.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-02.mp3",
+  "voice": "pl_PL-gosia-medium",
+  "voiceId": "gosia",
+  "hash": "b0ad885adb61c898",
+  "duration": 898.63,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 18.04
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Sejm ponownie zagłosuje nad dwukadencyjnością wójtów i burmistrzów",
+      "start": 18.74,
+      "end": 64.46
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Londyński sąd zgodził się na ekstradycję Michała Kuczmierowskiego",
+      "start": 65.16,
+      "end": 100.58
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Ostrzeżenia przed mrozem. W nocy możliwe poniżej -20 stopni",
+      "start": 101.28,
+      "end": 136.83
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Śledczy częściowo odblokowali telefon zamachowca z Krakowa",
+      "start": 137.53,
+      "end": 176.2
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "PiS bojkotuje niejawne posiedzenie Sejmu o Pegasusie",
+      "start": 176.9,
+      "end": 201.34
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Zmasowany atak rakietowy na Kijów, co najmniej 5 zabitych",
+      "start": 202.54,
+      "end": 241.03
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Nie żyje Warren Buffett. Miał 96 lat",
+      "start": 241.73,
+      "end": 268.73
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Osadnicy podpalili kościoły na Zachodnim Brzegu",
+      "start": 269.43,
+      "end": 309.48
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Spór o cła: USA chcą 15 proc. na towary z UE",
+      "start": 310.18,
+      "end": 356.46
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Jemen: Huti atakują stację gazową w Arabii Saudyjskiej, 370 tys. przesiedlonych",
+      "start": 357.16,
+      "end": 385.76
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Polskie myśliwce przechwyciły rosyjski Ił-20 nad Bałtykiem",
+      "start": 386.96,
+      "end": 425.37
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "Nvidia wyśle serwer AI w kosmos",
+      "start": 426.07,
+      "end": 459.63
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Kanada: cyberatak z użyciem AI na rządowe systemy",
+      "start": 460.33,
+      "end": 496.86
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "Światowy Dzień AIDS: cięcia funduszy grożą nowymi zakażeniami",
+      "start": 497.56,
+      "end": 551.17
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "Nie żyje Michael Caine",
+      "start": 551.87,
+      "end": 586.38
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Rzep wymyślono po spacerze z psem",
+      "start": 587.58,
+      "end": 621.66
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Kiwi znosi jajo ważące nawet jedną czwartą jej masy",
+      "start": 622.36,
+      "end": 647.13
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Księżyc Marsa Fobos powoli spada na planetę",
+      "start": 647.83,
+      "end": 676.43
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1914: Początek bitwy pod Limanową",
+      "start": 677.63,
+      "end": 703.44
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1853: Patent na destylację ropy naftowej",
+      "start": 704.14,
+      "end": 732.09
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1805: Bitwa pod Austerlitz",
+      "start": 732.79,
+      "end": 756.48
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Dysonans poznawczy",
+      "start": 757.68,
+      "end": 819.93
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Solaris: Kopia, która staje się kimś",
+      "start": 821.13,
+      "end": 881.13
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 882.33,
+      "end": 898.13
+    }
+  ]
+}

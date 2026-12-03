@@ -1,0 +1,194 @@
+{
+  "date": "2026-12-03",
+  "file": "2026-12-03-darkman.mp3",
+  "url": "audio/2026-12-03-darkman.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-03-darkman.mp3",
+  "voice": "pl_PL-darkman-medium",
+  "voiceId": "darkman",
+  "hash": "5e778be8896966a8",
+  "duration": 975.27,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 17.65
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "RPP nie zmieniła stóp procentowych",
+      "start": 18.35,
+      "end": 56.45
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Rubio: zestrzeliwanie rakiet nad Ukrainą przez Polskę „nie jest kontrowersyjne”",
+      "start": 57.15,
+      "end": 103.54
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Wyciek danych klientów smartSPOT, także danych kart",
+      "start": 104.24,
+      "end": 145.49
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Benzyna znów droższa. Nowe ceny maksymalne paliw",
+      "start": 146.19,
+      "end": 188.47
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Marznące opady i gołoledź. IMGW ostrzega",
+      "start": 189.17,
+      "end": 221.66
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Rosyjskie ataki zabiły w Ukrainie co najmniej 24 osoby",
+      "start": 222.86,
+      "end": 267.44
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Kongres przyjął drugą ustawę o aktach Epsteina",
+      "start": 268.14,
+      "end": 312.47
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Co najmniej 17 zabitych w zamieszkach w Papui",
+      "start": 313.17,
+      "end": 353.04
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Lokaut w baseballu. Zagrożony sezon 2027",
+      "start": 353.74,
+      "end": 398.78
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Zgromadzenie Ogólne ONZ wzywa Izrael do zakończenia obecności na terytoriach palestyńskich",
+      "start": 399.48,
+      "end": 436.78
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Wielka Brytania: „około 1000 dni”, by być gotowym do wojny",
+      "start": 437.98,
+      "end": 485.59
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "Składany iPhone Duo: brakuje ekranów na wymianę",
+      "start": 486.29,
+      "end": 516.8
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Agent AI „Dots” trafia do tańszego planu ChatGPT, także w Europie",
+      "start": 517.5,
+      "end": 559.12
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "COVID nadal groźniejszy dla kobiet w ciąży",
+      "start": 559.82,
+      "end": 603.62
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "„Duma i uprzedzenie” w nowej wersji na Netflixie",
+      "start": 604.32,
+      "end": 634.77
+    },
+    {
+      "id": "filmy-2",
+      "chapter": "tematy",
+      "label": "Policja zatrzymała 11 osób udostępniających pirackie filmy i seriale",
+      "start": 635.47,
+      "end": 674.3
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Żółw Jonathan ma blisko 200 lat",
+      "start": 675.5,
+      "end": 708.03
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Słońce co sekundę „chudnie” o ok. 4 mln ton",
+      "start": 708.73,
+      "end": 734.3
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Goryl, którego nikt nie widzi",
+      "start": 735,
+      "end": 765.23
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1830: Rząd Tymczasowy w powstaniu listopadowym",
+      "start": 766.43,
+      "end": 791.39
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1967: Pierwszy przeszczep serca",
+      "start": 792.09,
+      "end": 816.05
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1992: Pierwszy SMS: „Merry Christmas”",
+      "start": 816.75,
+      "end": 838.14
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Złudzenie gracza",
+      "start": 839.34,
+      "end": 892.2
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Solaris: Niedoskonały bóg",
+      "start": 893.4,
+      "end": 958.83
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 960.03,
+      "end": 974.77
+    }
+  ]
+}

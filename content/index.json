@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-12-03",
+      "headline": "RPP nie zmieniła stóp procentowych",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-1",
+          "title": "Rosyjskie ataki zabiły w Ukrainie co najmniej 24 osoby"
+        }
+      ],
+      "facts": [
+        "Żółw Jonathan ma blisko 200 lat",
+        "Goryl, którego nikt nie widzi",
+        "Słońce co sekundę „chudnie” o ok. 4 mln ton"
+      ],
+      "concept": "Złudzenie gracza"
+    },
+    {
       "date": "2026-12-02",
       "headline": "Sejm ponownie zagłosuje nad dwukadencyjnością wójtów i burmistrzów",
       "threads": [

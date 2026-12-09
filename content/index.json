@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-12-09",
+      "headline": "Tusk rozmawiał w Pekinie z Xi Jinpingiem",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-4",
+          "title": "Ponad 100 mln euro na schrony dla Ukrainy"
+        }
+      ],
+      "facts": [
+        "Kret gwiaździsty je szybciej niż mrugniesz",
+        "Hel znaleziono najpierw na Słońcu",
+        "Najstarsza zapisana melodia ma ok. 3400 lat"
+      ],
+      "concept": "Efekt posiadania"
+    },
+    {
       "date": "2026-12-03",
       "headline": "RPP nie zmieniła stóp procentowych",
       "threads": [

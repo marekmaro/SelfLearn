@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-09",
+  "file": "2026-12-09.mp3",
+  "url": "audio/2026-12-09.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-09.mp3",
+  "voice": "pl_PL-gosia-medium",
+  "voiceId": "gosia",
+  "hash": "b9d667d87646140c",
+  "duration": 948.09,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 15.58
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Tusk rozmawiał w Pekinie z Xi Jinpingiem",
+      "start": 16.28,
+      "end": 61.7
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Prezydent odwołał ambasadorów Kumocha i Solocha",
+      "start": 62.4,
+      "end": 103.83
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Strażacy wyciągnęli dziewięć żubrów z bagna",
+      "start": 104.53,
+      "end": 146.36
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Michał Fuja Dziennikarzem Roku Grand Press",
+      "start": 147.06,
+      "end": 184.56
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Oblodzenie i śnieg. Ostrzeżenia IMGW",
+      "start": 185.26,
+      "end": 219.88
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "AfD po raz pierwszy rządzi niemieckim landem",
+      "start": 221.08,
+      "end": 263.06
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Huti uderzyli w Kingdom Tower w Rijadzie, 13 rannych",
+      "start": 263.76,
+      "end": 296.76
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Katar oskarża Iran o atak na tankowiec z LNG",
+      "start": 297.46,
+      "end": 339.03
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Ponad 100 mln euro na schrony dla Ukrainy",
+      "start": 339.73,
+      "end": 381.2
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Wznowiono poszukiwania samolotu MH370",
+      "start": 381.9,
+      "end": 423.08
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Media: Pentagon ma plan wstrzymania pomocy dla Ukrainy na wypadek shutdownu",
+      "start": 424.28,
+      "end": 471.89
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "Chmury Amazona i Microsoftu pod unijnymi przepisami dla gigantów",
+      "start": 472.59,
+      "end": 511.09
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Microsoft wzywa do prawa ograniczającego najgroźniejszą AI",
+      "start": 511.79,
+      "end": 556.48
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "WHO: walki w Kongu mogą nasilić epidemię eboli",
+      "start": 557.18,
+      "end": 599.12
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "Nie żyje Frank Miller, twórca „Sin City” i „300”",
+      "start": 599.82,
+      "end": 634.04
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Hel znaleziono najpierw na Słońcu",
+      "start": 635.24,
+      "end": 665.44
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Kret gwiaździsty je szybciej niż mrugniesz",
+      "start": 666.14,
+      "end": 690
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Najstarsza zapisana melodia ma ok. 3400 lat",
+      "start": 690.7,
+      "end": 721.66
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1922: Gabriel Narutowicz pierwszym prezydentem RP",
+      "start": 722.86,
+      "end": 752.68
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1990: Lech Wałęsa wygrywa wybory prezydenckie",
+      "start": 753.38,
+      "end": 774.43
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1979: Świat wolny od ospy prawdziwej",
+      "start": 775.13,
+      "end": 804.73
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Efekt posiadania",
+      "start": 805.93,
+      "end": 859.66
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Człowiek w poszukiwaniu sensu: Wolność i odpowiedzialność",
+      "start": 860.86,
+      "end": 931.16
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 932.36,
+      "end": 947.59
+    }
+  ]
+}

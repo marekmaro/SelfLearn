@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-12-10",
+      "headline": "Google odda ok. 33 mln zł użytkownikom YouTube Premium",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-2",
+          "title": "Putin: Rosja zajmie cały obwód zaporoski"
+        }
+      ],
+      "facts": [
+        "Najwyższe drzewo świata ma ponad 116 metrów",
+        "Jeden „rok galaktyczny” trwa ok. 230 mln lat",
+        "Mit kontra fakt: test pianki nie przesądza o przyszłości"
+      ],
+      "concept": "Awersja do straty"
+    },
+    {
       "date": "2026-12-09",
       "headline": "Tusk rozmawiał w Pekinie z Xi Jinpingiem",
       "threads": [

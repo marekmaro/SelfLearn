@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-10",
+  "file": "2026-12-10-darkman.mp3",
+  "url": "audio/2026-12-10-darkman.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-10-darkman.mp3",
+  "voice": "pl_PL-darkman-medium",
+  "voiceId": "darkman",
+  "hash": "d565810110ab31ae",
+  "duration": 932.77,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 15.3
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Google odda ok. 33 mln zł użytkownikom YouTube Premium",
+      "start": 16,
+      "end": 66.21
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Pfizer zajął w Belgii pieniądze PAŻP",
+      "start": 66.91,
+      "end": 115.48
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Rejestr internetowych zbiórek na leczenie w planach MZ",
+      "start": 116.18,
+      "end": 161.66
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Awionetka spadła tuż obok domu w Rybniku",
+      "start": 162.36,
+      "end": 192
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Żurek odpowiada Nawrockiemu w sprawie sędziów TK",
+      "start": 192.7,
+      "end": 220.06
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Fed podniósł stopy procentowe",
+      "start": 221.26,
+      "end": 263.19
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Putin: Rosja zajmie cały obwód zaporoski",
+      "start": 263.89,
+      "end": 313.02
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Kneset głosuje dziś nad rządem Eisenkota",
+      "start": 313.72,
+      "end": 355.38
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Burza w Paragwaju: 11 ofiar, 800 tys. ludzi bez wody",
+      "start": 356.08,
+      "end": 395.74
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Syryjczycy świętowali dwie rocznice upadku Asada",
+      "start": 396.44,
+      "end": 430.09
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Szczątki drona w Krynicy Morskiej to polski dron szkoleniowy",
+      "start": 431.29,
+      "end": 466.19
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "USA: zarzuty przemytu chipów Nvidii do Chin",
+      "start": 466.89,
+      "end": 502.28
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Wyszukiwarka AI Exa pozyskała 500 mln dolarów",
+      "start": 502.98,
+      "end": 533.22
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "UE zaleca regularne badania serca",
+      "start": 533.92,
+      "end": 577.03
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "Nominacje do Złotych Globów: prowadzi „Odyseja”",
+      "start": 577.73,
+      "end": 612.68
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Najwyższe drzewo świata ma ponad 116 metrów",
+      "start": 613.88,
+      "end": 642.68
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Jeden „rok galaktyczny” trwa ok. 230 mln lat",
+      "start": 643.38,
+      "end": 672.66
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Mit kontra fakt: test pianki nie przesądza o przyszłości",
+      "start": 673.36,
+      "end": 708.13
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1980: Czesław Miłosz odbiera Nagrodę Nobla",
+      "start": 709.33,
+      "end": 736.06
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1956: Katowice odzyskują swoją nazwę",
+      "start": 736.76,
+      "end": 753.99
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1948: ONZ przyjmuje Powszechną Deklarację Praw Człowieka",
+      "start": 754.69,
+      "end": 783.21
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Awersja do straty",
+      "start": 784.41,
+      "end": 844.65
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Człowiek w poszukiwaniu sensu: Trzy drogi do sensu",
+      "start": 845.85,
+      "end": 915.35
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 916.55,
+      "end": 932.27
+    }
+  ]
+}

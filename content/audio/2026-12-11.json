@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-11",
+  "file": "2026-12-11.mp3",
+  "url": "audio/2026-12-11.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-11.mp3",
+  "voice": "pl_PL-gosia-medium",
+  "voiceId": "gosia",
+  "hash": "914bd918866183e0",
+  "duration": 944.66,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 15.39
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Atak zimy: śnieg, marznące opady i ostrzeżenia IMGW",
+      "start": 16.09,
+      "end": 56.44
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Benzyna poniżej 6 zł, diesel poniżej 7 zł",
+      "start": 57.14,
+      "end": 107.42
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Lotnisko Chopina przekroczy 25 mln pasażerów",
+      "start": 108.12,
+      "end": 153.51
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Polska grozi głosowaniem przeciw reformie ETS",
+      "start": 154.21,
+      "end": 191.48
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Senacka komisja za cięciem budżetu Kancelarii Prezydenta",
+      "start": 192.18,
+      "end": 229.81
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Gadi Eisenkot nowym premierem Izraela",
+      "start": 231.01,
+      "end": 269.15
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "Putin na konferencji: bez terminu końca wojny",
+      "start": 269.85,
+      "end": 314.98
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Inflacja w USA wciąż 3,7 proc.",
+      "start": 315.68,
+      "end": 356.5
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "UE porozumiała się w sprawie cyfrowego euro",
+      "start": 357.2,
+      "end": 409.68
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Iran zamyka szkoły przez grypę i brak energii",
+      "start": 410.38,
+      "end": 448.11
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Putin zapowiada wzmocnienie wojsk w Kaliningradzie",
+      "start": 449.31,
+      "end": 491.35
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "Amazon kupuje ponad 70 startów rakiet od Relativity Space",
+      "start": 492.05,
+      "end": 519.32
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Inżynier Google odchodzi w proteście przeciw tempu rozwoju AI",
+      "start": 520.02,
+      "end": 548.93
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "WHO apeluje o rozejm, by zatrzymać ebolę w Kongu",
+      "start": 549.63,
+      "end": 592.75
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "Zwiastun aktorskiego „Jak wytresować smoka 2”",
+      "start": 593.45,
+      "end": 619.6
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Rybitwa popielata co roku leci z Arktyki na Antarktydę i z powrotem",
+      "start": 620.8,
+      "end": 656.59
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Maraton ma 42,195 km przez start pod zamkiem Windsor",
+      "start": 657.29,
+      "end": 696.29
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Część wody na Ziemi jest starsza niż Słońce",
+      "start": 696.99,
+      "end": 726.8
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1618: Rozejm w Dywilinie: Rzeczpospolita największa w historii",
+      "start": 728,
+      "end": 759.19
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1946: ONZ powołuje UNICEF",
+      "start": 759.89,
+      "end": 786.67
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1981: Ostatnie obrady Komisji Krajowej „Solidarności” przed stanem wojennym",
+      "start": 787.37,
+      "end": 808.31
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Kierat hedoniczny (adaptacja hedoniczna)",
+      "start": 809.51,
+      "end": 866.37
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Człowiek w poszukiwaniu sensu: Mieć „po co”",
+      "start": 867.57,
+      "end": 929.33
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 930.53,
+      "end": 944.16
+    }
+  ]
+}

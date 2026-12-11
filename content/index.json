@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-12-11",
+      "headline": "Atak zimy: śnieg, marznące opady i ostrzeżenia IMGW",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-2",
+          "title": "Putin na konferencji: bez terminu końca wojny"
+        }
+      ],
+      "facts": [
+        "Rybitwa popielata co roku leci z Arktyki na Antarktydę i z powrotem",
+        "Część wody na Ziemi jest starsza niż Słońce",
+        "Maraton ma 42,195 km przez start pod zamkiem Windsor"
+      ],
+      "concept": "Kierat hedoniczny (adaptacja hedoniczna)"
+    },
+    {
       "date": "2026-12-10",
       "headline": "Google odda ok. 33 mln zł użytkownikom YouTube Premium",
       "threads": [

@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-12",
+  "file": "2026-12-12.mp3",
+  "url": "audio/2026-12-12.mp3",
+  "source": "https://github.com/marekmaro/SelfLearn/releases/download/lektor/2026-12-12.mp3",
+  "voice": "pl_PL-gosia-medium",
+  "voiceId": "gosia",
+  "hash": "d7135c0d1a25a3a6",
+  "duration": 955.23,
+  "items": [
+    {
+      "id": "intro",
+      "chapter": "polska",
+      "label": "Co dziś w wydaniu",
+      "start": 0.3,
+      "end": 16.79
+    },
+    {
+      "id": "pl-1",
+      "chapter": "polska",
+      "label": "Prezydent podpisał ustawę o nocnej prohibicji",
+      "start": 17.49,
+      "end": 74.02
+    },
+    {
+      "id": "pl-2",
+      "chapter": "polska",
+      "label": "Weto prezydenta dla ustawy o artystach",
+      "start": 74.72,
+      "end": 119.06
+    },
+    {
+      "id": "pl-3",
+      "chapter": "polska",
+      "label": "Śnieżyce na północy: możliwy efekt morza",
+      "start": 119.76,
+      "end": 159.66
+    },
+    {
+      "id": "pl-4",
+      "chapter": "polska",
+      "label": "Pożar stoczni jachtowej w Olecku",
+      "start": 160.36,
+      "end": 201.49
+    },
+    {
+      "id": "pl-5",
+      "chapter": "polska",
+      "label": "Skoczkowie ósmi w drużynówce w Titisee-Neustadt",
+      "start": 202.19,
+      "end": 243.93
+    },
+    {
+      "id": "sw-1",
+      "chapter": "swiat",
+      "label": "Trump: Putin zgodził się na świąteczne rozejmy",
+      "start": 245.13,
+      "end": 290.55
+    },
+    {
+      "id": "sw-2",
+      "chapter": "swiat",
+      "label": "UE uzgodniła 22. pakiet sankcji wobec Rosji",
+      "start": 291.25,
+      "end": 335.76
+    },
+    {
+      "id": "sw-3",
+      "chapter": "swiat",
+      "label": "Strzelanina przy meczecie w Milwaukee",
+      "start": 336.46,
+      "end": 374.7
+    },
+    {
+      "id": "sw-4",
+      "chapter": "swiat",
+      "label": "Guggenheim w Abu Zabi wreszcie otwarty",
+      "start": 375.4,
+      "end": 404.97
+    },
+    {
+      "id": "sw-5",
+      "chapter": "swiat",
+      "label": "Mróz i burze w Strefie Gazy",
+      "start": 405.67,
+      "end": 431.54
+    },
+    {
+      "id": "bezpieczenstwo-1",
+      "chapter": "tematy",
+      "label": "Cyberatak na czeskie MSW",
+      "start": 432.74,
+      "end": 473.02
+    },
+    {
+      "id": "technologia-1",
+      "chapter": "tematy",
+      "label": "Luki w systemach granicznych odsłoniły dane paszportowe znanych osób",
+      "start": 473.72,
+      "end": 513.58
+    },
+    {
+      "id": "ai-1",
+      "chapter": "tematy",
+      "label": "Bill Gates: przez AI cyberataki będą co tydzień",
+      "start": 514.28,
+      "end": 552.12
+    },
+    {
+      "id": "zdrowie-1",
+      "chapter": "tematy",
+      "label": "Regularność snu może być równie ważna jak jego długość",
+      "start": 552.82,
+      "end": 588.82
+    },
+    {
+      "id": "filmy-1",
+      "chapter": "tematy",
+      "label": "„Budapeszt 1957” László Nemesa w kinach",
+      "start": 589.52,
+      "end": 626.89
+    },
+    {
+      "id": "fact-2",
+      "chapter": "ciekawostki",
+      "label": "Pierwsze zdjęcia płatków śniegu zrobił rolnik",
+      "start": 628.09,
+      "end": 663.66
+    },
+    {
+      "id": "fact-1",
+      "chapter": "ciekawostki",
+      "label": "Szczury śmieją się, gdy się je łaskocze",
+      "start": 664.36,
+      "end": 694.33
+    },
+    {
+      "id": "fact-3",
+      "chapter": "ciekawostki",
+      "label": "Io to najbardziej wulkaniczne miejsce w Układzie Słonecznym",
+      "start": 695.03,
+      "end": 722.56
+    },
+    {
+      "id": "otd-1",
+      "chapter": "historia",
+      "label": "1586: Umiera król Stefan Batory",
+      "start": 723.76,
+      "end": 753.87
+    },
+    {
+      "id": "otd-2",
+      "chapter": "historia",
+      "label": "1915: Urodził się Jeremi Przybora",
+      "start": 754.57,
+      "end": 774.67
+    },
+    {
+      "id": "otd-3",
+      "chapter": "historia",
+      "label": "1901: Marconi odbiera sygnał radiowy zza Atlantyku",
+      "start": 775.37,
+      "end": 807.32
+    },
+    {
+      "id": "concept",
+      "chapter": "pojecie",
+      "label": "Pojęcie: Reguła szczytu i końca",
+      "start": 808.52,
+      "end": 866.14
+    },
+    {
+      "id": "book",
+      "chapter": "ksiazka",
+      "label": "Człowiek w poszukiwaniu sensu: Podsumowanie tygodnia",
+      "start": 867.34,
+      "end": 936.85
+    },
+    {
+      "id": "evening",
+      "chapter": "wieczor",
+      "label": "Na wieczór",
+      "start": 938.05,
+      "end": 954.73
+    }
+  ]
+}

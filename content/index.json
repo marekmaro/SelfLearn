@@ -1,6 +1,23 @@
 {
   "editions": [
     {
+      "date": "2026-12-12",
+      "headline": "Prezydent podpisał ustawę o nocnej prohibicji",
+      "threads": [
+        {
+          "name": "Wojna w Ukrainie",
+          "item": "sw-1",
+          "title": "Trump: Putin zgodził się na świąteczne rozejmy"
+        }
+      ],
+      "facts": [
+        "Szczury śmieją się, gdy się je łaskocze",
+        "Pierwsze zdjęcia płatków śniegu zrobił rolnik",
+        "Io to najbardziej wulkaniczne miejsce w Układzie Słonecznym"
+      ],
+      "concept": "Reguła szczytu i końca"
+    },
+    {
       "date": "2026-12-11",
       "headline": "Atak zimy: śnieg, marznące opady i ostrzeżenia IMGW",
       "threads": [

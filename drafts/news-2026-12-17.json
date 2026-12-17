@@ -1,0 +1,610 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T10:54:39.864Z",
+  "reviewRequired": true,
+  "note": "Nagłówki RSS z Polski, świata i działów wybranych w poprzednim wydaniu. Sprawdź źródła i fakty, otwórz artykuł wydawcy, napisz streszczenie własnymi słowami i przenieś zaakceptowane pozycje do wydania.",
+  "sections": {
+    "polska": [
+      {
+        "title": "USA czekają na ruch Polski. Chodzi o drugą elektrownię jądrową - Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjNXQ2hweF8wc2VIcFNaVnBSbFFGMlllSVc3dExIUEZHR0RXdG5HSldnanJuaVlFTElJWWdLcWpHT1BkaldnWmNISm9nU1BRb3pZLWpMa0VicG85bi10MjRwdjU4Q09kb1FWMnJvcklNcXpoQ3B3UHZ5dktfZkxtVTRhNnF1M0UwSXhmR1ZMUnNTd3RnT0diOXd3LXozYTA?oc=5",
+        "source": "Wiadomości Onet",
+        "publishedAt": "2026-12-17T03:56:35.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNUjNXQ2hweF8wc2VIcFNaVnBSbFFGMlllSVc3dExIUEZHR0RXdG5HSldnanJuaVlFTElJWWdLcWpHT1BkaldnWmNISm9nU1BRb3pZLWpMa0VicG85bi10MjRwdjU4Q09kb1FWMnJvcklNcXpoQ3B3UHZ5dktfZkxtVTRhNnF1M0UwSXhmR1ZMUnNTd3RnT0diOXd3LXozYTA?oc=5\" target=\"_blank\">USA czekają na ruch Polski. Chodzi o drugą elektrownię jądrową</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wiadomości Onet</font>"
+      },
+      {
+        "title": "CERT Polska publikuje poradnik o przygotowaniu organizacji na ataki ransomware - Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNS09zSElDMmlIN21iZUx3U2pzUmpybHBGVXJsRXV6ZDZGMThvT1czQjhIM0dGY1dCY3RZNWRyOFBvU3lQVTNoOWtUT0p3UnpWSGNIaUN5ekNkV2lHc3QyZGtrclhtUWg4MXN4OFVWLVZKYUwyeUVCcU5FSC12aERzcmFaRno3MGdKRHhJSVluQ2dpVWtJR3FxWGFRS2Q2R1dDVVFUOUdXWmdUaW5PM3g3UXh3?oc=5",
+        "source": "Gov.pl",
+        "publishedAt": "2026-12-17T07:05:03.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNS09zSElDMmlIN21iZUx3U2pzUmpybHBGVXJsRXV6ZDZGMThvT1czQjhIM0dGY1dCY3RZNWRyOFBvU3lQVTNoOWtUT0p3UnpWSGNIaUN5ekNkV2lHc3QyZGtrclhtUWg4MXN4OFVWLVZKYUwyeUVCcU5FSC12aERzcmFaRno3MGdKRHhJSVluQ2dpVWtJR3FxWGFRS2Q2R1dDVVFUOUdXWmdUaW5PM3g3UXh3?oc=5\" target=\"_blank\">CERT Polska publikuje poradnik o przygotowaniu organizacji na ataki ransomware</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gov.pl</font>"
+      },
+      {
+        "title": "Polska współtworzy przyszłość europejskiej eksploracji kosmosu. Posiedzenie Rady ESA w Rzymie. - POLSA - Polska Agencja Kosmiczna",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4N1NLS2lNU2NGUG12RW1wNWZoTXdZbjlSdFNydExURjVjTTVDSmNPOUdBS1Z5NnEzbEJ2R1k0Q1hQU1pEY2I0YTFuY2ZEdkxhZDVEUnB0cw?oc=5",
+        "source": "POLSA - Polska Agencja Kosmiczna",
+        "publishedAt": "2026-12-17T10:20:42.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4N1NLS2lNU2NGUG12RW1wNWZoTXdZbjlSdFNydExURjVjTTVDSmNPOUdBS1Z5NnEzbEJ2R1k0Q1hQU1pEY2I0YTFuY2ZEdkxhZDVEUnB0cw?oc=5\" target=\"_blank\">Polska współtworzy przyszłość europejskiej eksploracji kosmosu. Posiedzenie Rady ESA w Rzymie.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">POLSA - Polska Agencja Kosmiczna</font>"
+      },
+      {
+        "title": "Polska dostała szansę dzięki G20. Teraz tylko my sami możemy to popsuć - Gazeta Prawna",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQMEhWTXVZaUp5OTZkQ2xUSnpWZlNGdDZWaDJPZlVYSTNhMUhBbWpvTF9zdEI5V1FYbllNZzRKUV90YzRFWnVvQ0xHTlNORHZ5eWpld2FlTENTSzhtTTVkVWg1SEtsbExFY1NwdjlZbmRjdjAyazlBQXdYSWowUTNWcmZtejBOdmVvLThWdHFFaU9RQS1HQ2JXanJBVUJyYnhwMXBfVFFVZw?oc=5",
+        "source": "Gazeta Prawna",
+        "publishedAt": "2026-12-17T09:28:31.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQMEhWTXVZaUp5OTZkQ2xUSnpWZlNGdDZWaDJPZlVYSTNhMUhBbWpvTF9zdEI5V1FYbllNZzRKUV90YzRFWnVvQ0xHTlNORHZ5eWpld2FlTENTSzhtTTVkVWg1SEtsbExFY1NwdjlZbmRjdjAyazlBQXdYSWowUTNWcmZtejBOdmVvLThWdHFFaU9RQS1HQ2JXanJBVUJyYnhwMXBfVFFVZw?oc=5\" target=\"_blank\">Polska dostała szansę dzięki G20. Teraz tylko my sami możemy to popsuć</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazeta Prawna</font>"
+      },
+      {
+        "title": "Zagraniczny kapitał szuka miejsca w Europie. Polska ma mocne atuty, ale też słabe punkty - Forsal.pl",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWnk1REctbTh1UE5ZeXVxMU1wWnVBcGFiUmZEUk5HR1h4cEZjZV9pbzBraUJ3anJXdXFTZ2labnZ5cWlWRkVvSFlxTVhGUllnZG1qcm9lN1VmX1BJNjhobS1LUUdLaXlFanBSb01IUjh2eXV3TVkzNTQ1SXRBUnRuQzVXUHd1VHhsTXpETDNEd3paM0s4dlZaWXlWeGpETHREcF9OYkJpVk9RTUEyZG9DTnlOS2J4N1VSamlTWThySXpmN0poVFBhd2Rn?oc=5",
+        "source": "Forsal.pl",
+        "publishedAt": "2026-12-17T09:18:24.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNWnk1REctbTh1UE5ZeXVxMU1wWnVBcGFiUmZEUk5HR1h4cEZjZV9pbzBraUJ3anJXdXFTZ2labnZ5cWlWRkVvSFlxTVhGUllnZG1qcm9lN1VmX1BJNjhobS1LUUdLaXlFanBSb01IUjh2eXV3TVkzNTQ1SXRBUnRuQzVXUHd1VHhsTXpETDNEd3paM0s4dlZaWXlWeGpETHREcF9OYkJpVk9RTUEyZG9DTnlOS2J4N1VSamlTWThySXpmN0poVFBhd2Rn?oc=5\" target=\"_blank\">Zagraniczny kapitał szuka miejsca w Europie. Polska ma mocne atuty, ale też słabe punkty</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forsal.pl</font>"
+      },
+      {
+        "title": "Wasyl Bodnar żegna się z Polską. Ambasador Ukrainy kończy misję - RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVZPVkllbXJldXBtSGlXSG03cG5GVmJYbFhORkR1eTV3Z1JXVndsRExUR3FVLTBIcUl5TGdwSmdZbGNhUzAtSnVPY0RwZHpPamhXYWFubGhPcmxKcEktX1NrUTRJNEQ2YS1hbS1GdEc4Uk85Z0lVQlZTbmNhWDNXb1FDWUQycFNZajhsSWFDa0YwVmV0bG96emlKclhSUG5WSWxmRFZLVlVqdlJiTElQYjV3?oc=5",
+        "source": "RMF24",
+        "publishedAt": "2026-12-17T09:59:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPLVZPVkllbXJldXBtSGlXSG03cG5GVmJYbFhORkR1eTV3Z1JXVndsRExUR3FVLTBIcUl5TGdwSmdZbGNhUzAtSnVPY0RwZHpPamhXYWFubGhPcmxKcEktX1NrUTRJNEQ2YS1hbS1GdEc4Uk85Z0lVQlZTbmNhWDNXb1FDWUQycFNZajhsSWFDa0YwVmV0bG96emlKclhSUG5WSWxmRFZLVlVqdlJiTElQYjV3?oc=5\" target=\"_blank\">Wasyl Bodnar żegna się z Polską. Ambasador Ukrainy kończy misję</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RMF24</font>"
+      },
+      {
+        "title": "Trimlogic łączy siły z Clarite Polska. W planie jest fuzja spółek - wnp.pl",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmpwYTNSdkUta2FwOVVtbmNtWUtfRE95MHJfV3IyUW5WbkQyLUN0cDMyUGEtWF84VEtWd1pVVWRvY3lLQ0dJcWQ5RndZZTVmakpyR2R5OEhNUHBkbTExUGJiZmtORnhEZXJDMlRNRUhTcml2b0F5NEFBamdLazZ0OWhWRVFLdm9EU0l1NmttSkl6bU9saGNsQ0dTcUxBV1FJR2RJ?oc=5",
+        "source": "wnp.pl",
+        "publishedAt": "2026-12-17T10:16:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxQZmpwYTNSdkUta2FwOVVtbmNtWUtfRE95MHJfV3IyUW5WbkQyLUN0cDMyUGEtWF84VEtWd1pVVWRvY3lLQ0dJcWQ5RndZZTVmakpyR2R5OEhNUHBkbTExUGJiZmtORnhEZXJDMlRNRUhTcml2b0F5NEFBamdLazZ0OWhWRVFLdm9EU0l1NmttSkl6bU9saGNsQ0dTcUxBV1FJR2RJ?oc=5\" target=\"_blank\">Trimlogic łączy siły z Clarite Polska. W planie jest fuzja spółek</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">wnp.pl</font>"
+      },
+      {
+        "title": "Polska ma produkować chipy. Prezydent podpisał ustawę, ale pyta: gdzie są na to pieniądze? - CyberDefence24",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWjJxaW5TRGpqWEhyQVFncW1wMElmU1JTYWo4MzZINkN6b2Nhd19rRVZNUUNENzk2V1c4ajdQU09sako1c3EzRjl6dkg4RER1bDNucDQ3djdlTktFU2o4bW1MbmlFamtzQUhPMGJSZUtmX0lnbm1kQkdpWm5OblRmaV9zY2IzVnRyZ0R5RXctX1EwODE0Ql9zOF9GT191TzU4SW9tSXNxZ0NDbHRuVXgtbXBhdnRvaWt5UmlheFRiZ0xBSGNtN3hHbW51cEZRbmZWVHc?oc=5",
+        "source": "CyberDefence24",
+        "publishedAt": "2026-12-17T08:58:03.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOWjJxaW5TRGpqWEhyQVFncW1wMElmU1JTYWo4MzZINkN6b2Nhd19rRVZNUUNENzk2V1c4ajdQU09sako1c3EzRjl6dkg4RER1bDNucDQ3djdlTktFU2o4bW1MbmlFamtzQUhPMGJSZUtmX0lnbm1kQkdpWm5OblRmaV9zY2IzVnRyZ0R5RXctX1EwODE0Ql9zOF9GT191TzU4SW9tSXNxZ0NDbHRuVXgtbXBhdnRvaWt5UmlheFRiZ0xBSGNtN3hHbW51cEZRbmZWVHc?oc=5\" target=\"_blank\">Polska ma produkować chipy. Prezydent podpisał ustawę, ale pyta: gdzie są na to pieniądze?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CyberDefence24</font>"
+      },
+      {
+        "title": "Polska się wyludnia. Nawet wzrost dzietności nie zatrzyma spadku liczby ludności - Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXQ0SEkwZnBabW1VbnVKdFhmVHdONWx0WnFHVXVYSnBxS251cFp2QmQyLTVteUhkdWpVdzRZajNVSTh6VWlYX3VqZHAwYVVaUlcwOXFkbFdqR2JOU2hXVFVrRllUa2g3TXdlQk1UUWlTY3lJSW1PZjJwTlJSQWFBUVJFdEpObFZSY3hOQkQ0UEd2V3R1R2NzTGMwX2RVMHltQnNVdWZ5R0JVUjZZSkpVemdROXlZV2h1X3FxZA?oc=5",
+        "source": "Rzeczpospolita",
+        "publishedAt": "2026-12-17T05:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNMXQ0SEkwZnBabW1VbnVKdFhmVHdONWx0WnFHVXVYSnBxS251cFp2QmQyLTVteUhkdWpVdzRZajNVSTh6VWlYX3VqZHAwYVVaUlcwOXFkbFdqR2JOU2hXVFVrRllUa2g3TXdlQk1UUWlTY3lJSW1PZjJwTlJSQWFBUVJFdEpObFZSY3hOQkQ0UEd2V3R1R2NzTGMwX2RVMHltQnNVdWZ5R0JVUjZZSkpVemdROXlZV2h1X3FxZA?oc=5\" target=\"_blank\">Polska się wyludnia. Nawet wzrost dzietności nie zatrzyma spadku liczby ludności</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rzeczpospolita</font>"
+      },
+      {
+        "title": "Rekordowa kara dla Google za udostępnianie dzieciom narzędzi AI - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcG91ZzhUUE5MVGxPY2szYUNMLV9OY0ZPTTFncFgzM3NRcV9VMkl0YlRST1RRenBhWTYwaUNGNldxcUlPU3VYdU50akVCZlpkbnV1QzhpSWJHdG51b3fSAWNBVV95cUxOSUV3MXA4NVJVTEJDOWV6czlFa0ZpVW1pTVJtdkVlTUVpMWRvTUQ0czJoY1JrcWkwdU9Ta09ZRE1FLWNwZHpEdk1aUjNiSjF3OG5qazR4WDlGYUNXcjlpTTFSMDA?oc=5",
+        "source": "BBC",
+        "publishedAt": "2026-12-17T10:43:31.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcG91ZzhUUE5MVGxPY2szYUNMLV9OY0ZPTTFncFgzM3NRcV9VMkl0YlRST1RRenBhWTYwaUNGNldxcUlPU3VYdU50akVCZlpkbnV1QzhpSWJHdG51b3fSAWNBVV95cUxOSUV3MXA4NVJVTEJDOWV6czlFa0ZpVW1pTVJtdkVlTUVpMWRvTUQ0czJoY1JrcWkwdU9Ta09ZRE1FLWNwZHpEdk1aUjNiSjF3OG5qazR4WDlGYUNXcjlpTTFSMDA?oc=5\" target=\"_blank\">Rekordowa kara dla Google za udostępnianie dzieciom narzędzi AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>"
+      },
+      {
+        "title": "Polska traci odporność na globalne szoki. \"Dobrze już było\" - Interia Biznes",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2NXbmhlS0c5VWYtVVpPOHVlRVAzY2ltb3E4V2hFUHE3aHd1LTdGRmxvR1k0bTZaS1d5RXh1VTFfTEVybVBBZmZIRjBfRFRVak4yLUt2Z0RhSmllZzdqOHdqQThyenlpOUJxMFVDZ1Y2QXZaX08wdmU3Nml2LWJhMncybkZjeFZWMU1DVk9DTEIxWEFzb1ZxcmxjUnNYMW10bTh1RHViemhmOTg?oc=5",
+        "source": "Interia Biznes",
+        "publishedAt": "2026-12-17T06:10:05.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2NXbmhlS0c5VWYtVVpPOHVlRVAzY2ltb3E4V2hFUHE3aHd1LTdGRmxvR1k0bTZaS1d5RXh1VTFfTEVybVBBZmZIRjBfRFRVak4yLUt2Z0RhSmllZzdqOHdqQThyenlpOUJxMFVDZ1Y2QXZaX08wdmU3Nml2LWJhMncybkZjeFZWMU1DVk9DTEIxWEFzb1ZxcmxjUnNYMW10bTh1RHViemhmOTg?oc=5\" target=\"_blank\">Polska traci odporność na globalne szoki. \"Dobrze już było\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interia Biznes</font>"
+      },
+      {
+        "title": "Wspólne oświadczenie Polski i USA dotyczące współpracy atomowej - TVN24",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGZFWFhDdjFKQ3U0d2xYOV9uWFBHaWZieS14N1A2M1BGYXFzUkxkY2ZXSC15YWJ1cVVVS0djSXJpM3RFaEFpMXI5Q2hnSldmeENxYXg3YTd1cThXMUFEcGVacHRqdHZDRkJDN2NyLXBfTEhSakpxaHNrbGxsVm1uX2xFODVUYmZvN243bWpjV3BOT1dicXpzajRrQkJVU3lRWENVVV96TnVHZTNfdXRWSWFPZw?oc=5",
+        "source": "TVN24",
+        "publishedAt": "2026-12-17T06:32:07.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQTGZFWFhDdjFKQ3U0d2xYOV9uWFBHaWZieS14N1A2M1BGYXFzUkxkY2ZXSC15YWJ1cVVVS0djSXJpM3RFaEFpMXI5Q2hnSldmeENxYXg3YTd1cThXMUFEcGVacHRqdHZDRkJDN2NyLXBfTEhSakpxaHNrbGxsVm1uX2xFODVUYmZvN243bWpjV3BOT1dicXpzajRrQkJVU3lRWENVVV96TnVHZTNfdXRWSWFPZw?oc=5\" target=\"_blank\">Wspólne oświadczenie Polski i USA dotyczące współpracy atomowej</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVN24</font>"
+      }
+    ],
+    "swiat": [
+      {
+        "title": "Franciszek Mikołajczyk laureatem World Open Music Competition 2026 - Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWVNfYWFjQlAxOTJDeDBjTEg0WlZpeTJaU0tEd2FGdFdFQXdVSWR2aU1OU0YwM3NBYkt2QlN5NTlmbDBCWWE5VnQtSVBhb21iN2JBaThWTURTc0VKcXo5X0o4RnFDaHRxVUcyelhkUVlCcUpfdDB6NUxmNUJqUFk3VFhwejUtR0VkdEpURGZndlFDdVpRdDNNaFZTQmxyNHc?oc=5",
+        "source": "Gov.pl",
+        "publishedAt": "2026-12-17T07:49:50.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxQWVNfYWFjQlAxOTJDeDBjTEg0WlZpeTJaU0tEd2FGdFdFQXdVSWR2aU1OU0YwM3NBYkt2QlN5NTlmbDBCWWE5VnQtSVBhb21iN2JBaThWTURTc0VKcXo5X0o4RnFDaHRxVUcyelhkUVlCcUpfdDB6NUxmNUJqUFk3VFhwejUtR0VkdEpURGZndlFDdVpRdDNNaFZTQmxyNHc?oc=5\" target=\"_blank\">Franciszek Mikołajczyk laureatem World Open Music Competition 2026</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gov.pl</font>"
+      },
+      {
+        "title": "World Sports Photography Awards: zdjęcie Alberta Parysa w finale w kategorii „Urban & Extreme - wspinanie.pl",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44cHhxdXpZN3piVjA5Ukp3eTI5bFMwMzRpYWhNS3R1bkprWkI2TmNGUzJIRm9QZkRfaUxwV0RnVTVzOHNQY3BSS1RvV3l6NUloSjIwbnpvczRHQVMtR1dEaGI2dHZfdHotOHBwN3Y3VHFrZ21zdzhFQ2laaVZpdDg?oc=5",
+        "source": "wspinanie.pl",
+        "publishedAt": "2026-12-17T09:10:50.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE44cHhxdXpZN3piVjA5Ukp3eTI5bFMwMzRpYWhNS3R1bkprWkI2TmNGUzJIRm9QZkRfaUxwV0RnVTVzOHNQY3BSS1RvV3l6NUloSjIwbnpvczRHQVMtR1dEaGI2dHZfdHotOHBwN3Y3VHFrZ21zdzhFQ2laaVZpdDg?oc=5\" target=\"_blank\">World Sports Photography Awards: zdjęcie Alberta Parysa w finale w kategorii „Urban & Extreme</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">wspinanie.pl</font>"
+      },
+      {
+        "title": "Tryb Hardcore w World of Warcraft Forever wystartuje 4 lutego - IGN Polska",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2lxNnpzOHRoV2NXeWxscWZjVm9INUxjNmZlRnJEci0zemkyM00xd29SdWFKcDdKbEZ4TmpxUHdsTHpaQXZVV19famRfekNGZTFtakc5dnhKRzdweFRxWTFobDhKOWNseEJhVWFXeDNBUlpKNUIycDIxX0tIYzBpbjhvaHB2bUtuMTJtN1pMQXRmcDg5b0F5UEpwNVc5a0NZZVl6OUhsckxaLXhwcDliQndn?oc=5",
+        "source": "IGN Polska",
+        "publishedAt": "2026-12-17T08:44:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPb2lxNnpzOHRoV2NXeWxscWZjVm9INUxjNmZlRnJEci0zemkyM00xd29SdWFKcDdKbEZ4TmpxUHdsTHpaQXZVV19famRfekNGZTFtakc5dnhKRzdweFRxWTFobDhKOWNseEJhVWFXeDNBUlpKNUIycDIxX0tIYzBpbjhvaHB2bUtuMTJtN1pMQXRmcDg5b0F5UEpwNVc5a0NZZVl6OUhsckxaLXhwcDliQndn?oc=5\" target=\"_blank\">Tryb Hardcore w World of Warcraft Forever wystartuje 4 lutego</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN Polska</font>"
+      },
+      {
+        "title": "Dlaczego wciąż chcemy zmieniać świat na lepsze? - AGH",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVl8zSFEtS2FHdkp4S19BemlySUdzd1pobktUQndfY1YtMkVSekNkcmpnVmNUbjh2eF9jZmVRYlVZYm56WWhzR3BOTVNmbDVobHktQlI2RHhoN0Q2bFpNRDR0YVNpMUxWeDJjbWpKSVd5OFFPMkJYYlQyTm1ZMm5WVVBMamx5SlZZb25Wc0xuczg0UURSbzcwLWIyX1ZiUHc?oc=5",
+        "source": "AGH",
+        "publishedAt": "2026-12-17T06:53:52.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNVl8zSFEtS2FHdkp4S19BemlySUdzd1pobktUQndfY1YtMkVSekNkcmpnVmNUbjh2eF9jZmVRYlVZYm56WWhzR3BOTVNmbDVobHktQlI2RHhoN0Q2bFpNRDR0YVNpMUxWeDJjbWpKSVd5OFFPMkJYYlQyTm1ZMm5WVVBMamx5SlZZb25Wc0xuczg0UURSbzcwLWIyX1ZiUHc?oc=5\" target=\"_blank\">Dlaczego wciąż chcemy zmieniać świat na lepsze?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">AGH</font>"
+      },
+      {
+        "title": "World of Tanks - rozmawiamy ze Stevem Buscemim, gwiazdą Armagedonu i Wściekłych Psów - PPE",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXdXVU5jbUZJRkRBbmdBNWdTTGNnaXM1ZFpBV2x2TVRIdy1XWEdCZVgyTUhfa0lRSl9scUdYZDFqYmF4WF81N1NUOUlOS3diSkV6bUNuOEx4dmdyeW9YLUU0am9GbDRPNkFRdnlwTVVrNU94RjROVTI3TGl0MzBsV25CQl96Sno1UjFBamJVMXlqT1d2REFTQW1Nd1pBd1RCUlBUcWlXdmJOWjNadm44WVhGZ2hmRU9jeUM4Z2tWSENmQ1k?oc=5",
+        "source": "PPE",
+        "publishedAt": "2026-12-17T08:12:57.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXdXVU5jbUZJRkRBbmdBNWdTTGNnaXM1ZFpBV2x2TVRIdy1XWEdCZVgyTUhfa0lRSl9scUdYZDFqYmF4WF81N1NUOUlOS3diSkV6bUNuOEx4dmdyeW9YLUU0am9GbDRPNkFRdnlwTVVrNU94RjROVTI3TGl0MzBsV25CQl96Sno1UjFBamJVMXlqT1d2REFTQW1Nd1pBd1RCUlBUcWlXdmJOWjNadm44WVhGZ2hmRU9jeUM4Z2tWSENmQ1k?oc=5\" target=\"_blank\">World of Tanks - rozmawiamy ze Stevem Buscemim, gwiazdą Armagedonu i Wściekłych Psów</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PPE</font>"
+      },
+      {
+        "title": "Kilka minut i świat poznałby prawdę. Trump zdecydował w ostatniej chwili - PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2t4by1GM2RpeVlEN3EtTmcwMjVqc3I2VVl0V3VoTzVXb1hsSzBUZUoyUlZIaFIyOGJ6VHB6aTJxTzZqRVREQnlrWEp5MUMzWjNWamRuaUQwNkRZbFhnV1hPZVgxSnlZRFI2MU9FNzVadF9KRjhXcFFyQUpsTFV0R2dpSEhyYmd4RjhzQjFMOTJpb05EYzZHaEJ1WFIyV0R6VTF1YWVaRTRPUmh3Y0RPOW0yTmk?oc=5",
+        "source": "PolsatNews.pl",
+        "publishedAt": "2026-12-17T06:08:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2t4by1GM2RpeVlEN3EtTmcwMjVqc3I2VVl0V3VoTzVXb1hsSzBUZUoyUlZIaFIyOGJ6VHB6aTJxTzZqRVREQnlrWEp5MUMzWjNWamRuaUQwNkRZbFhnV1hPZVgxSnlZRFI2MU9FNzVadF9KRjhXcFFyQUpsTFV0R2dpSEhyYmd4RjhzQjFMOTJpb05EYzZHaEJ1WFIyV0R6VTF1YWVaRTRPUmh3Y0RPOW0yTmk?oc=5\" target=\"_blank\">Kilka minut i świat poznałby prawdę. Trump zdecydował w ostatniej chwili</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PolsatNews.pl</font>"
+      },
+      {
+        "title": "Świat oszalał na punkcie tego serialu. Ekranizacja słynnej powieści w streamingu - Dziennik.pl",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUx1c2R2OU1TQkJxX0c3Z0ViZzZpZzNzbGtZN0hUdFB6V2h2b2FwcGl5dldqeElfaE9tZmRjaXpKS3M4Qm1vNDJRek81aC1VTTQ2bUI2NHJiU0xVNHRab1lVd1VSTHpNaHFuU1ZwdlJTaXVTMFVLeFdOLXVzSEoxdUZZam0wNXctZEVrUVB6MkVoYndNWHA2cEdKYjFUXzYxRWhGVGxweGRLUXdxcjA4V1VLWWJGeWs?oc=5",
+        "source": "Dziennik.pl",
+        "publishedAt": "2026-12-17T10:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUx1c2R2OU1TQkJxX0c3Z0ViZzZpZzNzbGtZN0hUdFB6V2h2b2FwcGl5dldqeElfaE9tZmRjaXpKS3M4Qm1vNDJRek81aC1VTTQ2bUI2NHJiU0xVNHRab1lVd1VSTHpNaHFuU1ZwdlJTaXVTMFVLeFdOLXVzSEoxdUZZam0wNXctZEVrUVB6MkVoYndNWHA2cEdKYjFUXzYxRWhGVGxweGRLUXdxcjA4V1VLWWJGeWs?oc=5\" target=\"_blank\">Świat oszalał na punkcie tego serialu. Ekranizacja słynnej powieści w streamingu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dziennik.pl</font>"
+      },
+      {
+        "title": "Co łączy banana, matchę i artystyczny świat? Zobacz spektakularny finał warsztatów „Zrób kabaret”! - LM.pl",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWxpT2NtOW1KSnRqVUtaVTMyWWtiWnVYOUY4alhzcHJJRV9VRlNXWGRJSDZXM1RlUkYxVEJCeTFaSFVvUS1hRDBfbkxIeUFNeHRESVZjRV8xUktvYkRWSXRrMzZxZ0ZYT1NxSEgtcTI3UWs2dG45djJvdDV2VkJ1bXZScjFPQTlLbWZXZ0J6dDQ1SEt0RDdSVklhUzBoeUpMckZKZ1E1SXpCTDBTMlYxbTlibUJZR3VteUxqSXAxcWo?oc=5",
+        "source": "LM.pl",
+        "publishedAt": "2026-12-17T10:01:18.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWxpT2NtOW1KSnRqVUtaVTMyWWtiWnVYOUY4alhzcHJJRV9VRlNXWGRJSDZXM1RlUkYxVEJCeTFaSFVvUS1hRDBfbkxIeUFNeHRESVZjRV8xUktvYkRWSXRrMzZxZ0ZYT1NxSEgtcTI3UWs2dG45djJvdDV2VkJ1bXZScjFPQTlLbWZXZ0J6dDQ1SEt0RDdSVklhUzBoeUpMckZKZ1E1SXpCTDBTMlYxbTlibUJZR3VteUxqSXAxcWo?oc=5\" target=\"_blank\">Co łączy banana, matchę i artystyczny świat? Zobacz spektakularny finał warsztatów „Zrób kabaret”!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">LM.pl</font>"
+      },
+      {
+        "title": "Z fotela Łukasza Maciejewskiego: Salem i Nowy Świat - Teatr w Polsce",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHRaZ1JMZ3RNRlk3RVdYMzNQZUN3YWJ6aHprY3hVS3VVWU5DRFl3UDI4VkhvUEgxTGFHMHpyOFo2RkFtYVYybDdDOEVBTTV0ZWR3UFRTTFA4VEJONElSNzJEbDhZVXVYV2xGa1ZXR3BVa21xZ3QxTEZPYm41TEdhNQ?oc=5",
+        "source": "Teatr w Polsce",
+        "publishedAt": "2026-12-16T19:32:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPOHRaZ1JMZ3RNRlk3RVdYMzNQZUN3YWJ6aHprY3hVS3VVWU5DRFl3UDI4VkhvUEgxTGFHMHpyOFo2RkFtYVYybDdDOEVBTTV0ZWR3UFRTTFA4VEJONElSNzJEbDhZVXVYV2xGa1ZXR3BVa21xZ3QxTEZPYm41TEdhNQ?oc=5\" target=\"_blank\">Z fotela Łukasza Maciejewskiego: Salem i Nowy Świat</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Teatr w Polsce</font>"
+      },
+      {
+        "title": "Poker: World Series of Poker - CANAL+",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEVDNFFzWkpXR1pjcDNlT0syaGRaVkJrTEVWWW45T0FQbGJPYi1FSUdDZGxUckNXeFdRdE9WNmY2ekxNX254aEdaa1FtUmZ2MHJlMkF4dlBmTDluZkpMYU9nekpxZkltRi1mNUxkSHI5WHQ5aDFmZkduM1RlMUE1NEdVckZmZw?oc=5",
+        "source": "CANAL+",
+        "publishedAt": "2026-12-16T20:23:55.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNcEVDNFFzWkpXR1pjcDNlT0syaGRaVkJrTEVWWW45T0FQbGJPYi1FSUdDZGxUckNXeFdRdE9WNmY2ekxNX254aEdaa1FtUmZ2MHJlMkF4dlBmTDluZkpMYU9nekpxZkltRi1mNUxkSHI5WHQ5aDFmZkduM1RlMUE1NEdVckZmZw?oc=5\" target=\"_blank\">Poker: World Series of Poker</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">CANAL+</font>"
+      },
+      {
+        "title": "Sprawa ETC 'właściwie załatwiona'. Świat mówi o 'żałosnej' postawie Trumpa wobec Putina [NA POCZĄTEK DNIA] - Gazeta",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1lwMnk5VWlXcHJ4MTBrb2J0eHJzcmhEa1RrMlhrNklzLUR2Z25ob2V2NG5rZ3pGd3FWZzlndXdMd2dWbHpyVkFsV2Vza0p0NGhQT2doa3hUTnFRaHhaZXJtNXlNcHJJNWM5MlVoalQ5b1hadXVhYzNrRm5FdzVRa2poYTJMV0pXQ3B5Y3pDdFVzMFo3MXljTkZZNnhoR3ZUcE5rM05MNDIwcl95TGwxZms1S1FPQWNBVE5RNzVB?oc=5",
+        "source": "Gazeta",
+        "publishedAt": "2026-12-17T04:40:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQN1lwMnk5VWlXcHJ4MTBrb2J0eHJzcmhEa1RrMlhrNklzLUR2Z25ob2V2NG5rZ3pGd3FWZzlndXdMd2dWbHpyVkFsV2Vza0p0NGhQT2doa3hUTnFRaHhaZXJtNXlNcHJJNWM5MlVoalQ5b1hadXVhYzNrRm5FdzVRa2poYTJMV0pXQ3B5Y3pDdFVzMFo3MXljTkZZNnhoR3ZUcE5rM05MNDIwcl95TGwxZms1S1FPQWNBVE5RNzVB?oc=5\" target=\"_blank\">Sprawa ETC 'właściwie załatwiona'. Świat mówi o 'żałosnej' postawie Trumpa wobec Putina [NA POCZĄTEK DNIA]</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazeta</font>"
+      },
+      {
+        "title": "Rozmowa, której nigdy nie było, obiegła świat w dwa dni. Jak rozpoznać fałszywe narracje i deepfake’i - RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSF9rUy1qaDlGbFZxYXc5SDZBblY1OW1qMjNPVmg3R0xYMGZSRWRDelVHbkVsS3Q5ZGlnWWJLaWVDM1dVS3A1cjZlX0FPSVRUS2FQNWxEcUdHQXdqMlJ2cUlSX3JITEdNNzJ1TjFJZlN0bEhxOGI4OGFxZ0dydjRkMlpjQ3FDVk5La3A3a3hDSnhOcWdwcDNtNVdZSzBZcUlmV1NldWVuRzNITFVyMEdBWDNn?oc=5",
+        "source": "RMF24",
+        "publishedAt": "2026-12-17T08:21:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQSF9rUy1qaDlGbFZxYXc5SDZBblY1OW1qMjNPVmg3R0xYMGZSRWRDelVHbkVsS3Q5ZGlnWWJLaWVDM1dVS3A1cjZlX0FPSVRUS2FQNWxEcUdHQXdqMlJ2cUlSX3JITEdNNzJ1TjFJZlN0bEhxOGI4OGFxZ0dydjRkMlpjQ3FDVk5La3A3a3hDSnhOcWdwcDNtNVdZSzBZcUlmV1NldWVuRzNITFVyMEdBWDNn?oc=5\" target=\"_blank\">Rozmowa, której nigdy nie było, obiegła świat w dwa dni. Jak rozpoznać fałszywe narracje i deepfake’i</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RMF24</font>"
+      }
+    ],
+    "bezpieczenstwo": [
+      {
+        "title": "Ukraina coraz bliżej Unii Europejskiej. Jest porozumienie przywódców - PolsatNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUhqb043VzJrX3VSSnJXTHdaRGh0dm5NMm9xNHY3YXJKeDNvR3VKR0IxOGcyaXh1UXhHQzM2bU82X2oyaU1XVmkxUllFMkdUd1RZQ2dBU1h2RlNyZmdKdV9RUV9PRFo5RUt3VTNfSDlfaTQ1dUo4d0VxQzd3Zm5zQXNzU0dqQWplU0tPRGdQc2o3TFpkLWZpaTV0dDRUTURtU0RoamtrUDVaOHIwaTE1ZWNkZWtFUQ?oc=5",
+        "source": "PolsatNews.pl",
+        "publishedAt": "2026-12-17T05:35:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPZUhqb043VzJrX3VSSnJXTHdaRGh0dm5NMm9xNHY3YXJKeDNvR3VKR0IxOGcyaXh1UXhHQzM2bU82X2oyaU1XVmkxUllFMkdUd1RZQ2dBU1h2RlNyZmdKdV9RUV9PRFo5RUt3VTNfSDlfaTQ1dUo4d0VxQzd3Zm5zQXNzU0dqQWplU0tPRGdQc2o3TFpkLWZpaTV0dDRUTURtU0RoamtrUDVaOHIwaTE1ZWNkZWtFUQ?oc=5\" target=\"_blank\">Ukraina coraz bliżej Unii Europejskiej. Jest porozumienie przywódców</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PolsatNews.pl</font>"
+      },
+      {
+        "title": "Przełom w sprawie Ukrainy i Mołdawii. Jest zgoda wszystkich państw UE - Polskie Radio 24",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlFMM2FpaEhTa1Nab3JrN0gtcjdDZEZsVlRoU2ZuUW83RmJXcEk1YUFpUE52Qjl0QmVIdHhkbVBZQWtOUF9KUzhvYlNpUW9xdUVHSU5CcXdRZUtiX3FpUnRhN3dNeWlrMFdzNmIwenQ5d1hsUTd4UUhlWlJQNWtjMUlRZGFzTzdEVXpBcEIySkRYSmN1X29YNW91Nk9HbllDM1R0LS14cjZncEMtamtPdFhB?oc=5",
+        "source": "Polskie Radio 24",
+        "publishedAt": "2026-12-17T10:00:42.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxQTlFMM2FpaEhTa1Nab3JrN0gtcjdDZEZsVlRoU2ZuUW83RmJXcEk1YUFpUE52Qjl0QmVIdHhkbVBZQWtOUF9KUzhvYlNpUW9xdUVHSU5CcXdRZUtiX3FpUnRhN3dNeWlrMFdzNmIwenQ5d1hsUTd4UUhlWlJQNWtjMUlRZGFzTzdEVXpBcEIySkRYSmN1X29YNW91Nk9HbllDM1R0LS14cjZncEMtamtPdFhB?oc=5\" target=\"_blank\">Przełom w sprawie Ukrainy i Mołdawii. Jest zgoda wszystkich państw UE</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Polskie Radio 24</font>"
+      },
+      {
+        "title": "Szef MON wzywa NATO: Powinno teraz, nie czekając na eskalację, udowodnić gotowość do obrony - Defence24",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVW95dWFuVi10bmdlTVNnWVQ2ZE43ZFRJNFpLZGd4a2lfLXF5T0FWZ2lkbmhaRUl4bnV2X0xzZXhjRWtINTFTN015ODJiVi1CNWd6dndKTFhxMzlUV3BKdnlNTTJMR2JReHk5TXkwa05rT1dFRFI4VVVuQjVlSk1tTjBxLWN2N3h2Q3Q4NVJLeUhJX2dxczhBZzREZEpZY1J2ODZXTVVUV1ZudVM3ZFBwNmZyZ3RLSGYzVFZ3SVBBdXVjVlF2?oc=5",
+        "source": "Defence24",
+        "publishedAt": "2026-12-17T07:59:08.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOVW95dWFuVi10bmdlTVNnWVQ2ZE43ZFRJNFpLZGd4a2lfLXF5T0FWZ2lkbmhaRUl4bnV2X0xzZXhjRWtINTFTN015ODJiVi1CNWd6dndKTFhxMzlUV3BKdnlNTTJMR2JReHk5TXkwa05rT1dFRFI4VVVuQjVlSk1tTjBxLWN2N3h2Q3Q4NVJLeUhJX2dxczhBZzREZEpZY1J2ODZXTVVUV1ZudVM3ZFBwNmZyZ3RLSGYzVFZ3SVBBdXVjVlF2?oc=5\" target=\"_blank\">Szef MON wzywa NATO: Powinno teraz, nie czekając na eskalację, udowodnić gotowość do obrony</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Defence24</font>"
+      },
+      {
+        "title": "Ukraina w UE. Tusk: udało nam się zabezpieczyć polski rynek rolny - Forsal.pl",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEIwT1dXbU4zQ0pINzVQU1lzUDZmU1gxOXNtZi1PMVd1UnRhcVlTSzBxYl85WnZ4aWtjRkJHYTBMbFpOYmJTTEpNYmpfVjRvaW1jRjlDdHlMR3RkWFJKQWVfNDdQMEU2UmE2Y09tbGNFem5rRWhNOExVUzhMOXV6RkJ6TGdXODExTENMZ01rSlJJel93Qkh6ZFhSXzUzX1VxREw3ZVo5OTA4WWx2RGlN?oc=5",
+        "source": "Forsal.pl",
+        "publishedAt": "2026-12-17T05:07:02.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxPUEIwT1dXbU4zQ0pINzVQU1lzUDZmU1gxOXNtZi1PMVd1UnRhcVlTSzBxYl85WnZ4aWtjRkJHYTBMbFpOYmJTTEpNYmpfVjRvaW1jRjlDdHlMR3RkWFJKQWVfNDdQMEU2UmE2Y09tbGNFem5rRWhNOExVUzhMOXV6RkJ6TGdXODExTENMZ01rSlJJel93Qkh6ZFhSXzUzX1VxREw3ZVo5OTA4WWx2RGlN?oc=5\" target=\"_blank\">Ukraina w UE. Tusk: udało nam się zabezpieczyć polski rynek rolny</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forsal.pl</font>"
+      },
+      {
+        "title": "Ukraina zbliża się do UE. Do końca roku ma zapaść przełomowa decyzja - Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbV9tX1BrZmh4dEo3QmZ3bFhqNld3ZzVDZHNmS3hnNWZxS3M1YmpZZEdYdEFESXh4NWZoUjBNYU1FRmdtbDE3Qm43b0pRV3pEQTdLQldmVFR4MlNyUmFObndNaU9qZTJ2bmJrTWo2d0xtclVwTU12bnJsRURSYnF6QmNGT1R4Zw?oc=5",
+        "source": "Rzeczpospolita",
+        "publishedAt": "2026-12-17T04:02:16.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxQbV9tX1BrZmh4dEo3QmZ3bFhqNld3ZzVDZHNmS3hnNWZxS3M1YmpZZEdYdEFESXh4NWZoUjBNYU1FRmdtbDE3Qm43b0pRV3pEQTdLQldmVFR4MlNyUmFObndNaU9qZTJ2bmJrTWo2d0xtclVwTU12bnJsRURSYnF6QmNGT1R4Zw?oc=5\" target=\"_blank\">Ukraina zbliża się do UE. Do końca roku ma zapaść przełomowa decyzja</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rzeczpospolita</font>"
+      },
+      {
+        "title": "Ukraina w UE. Bruksela chce otworzyć wszystkie klastry negocjacyjne do końca 2026 r. - Wprost",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjQ1c0xoODFaWjU5MFBna3hsRVlSY2UzaGFuZnZhNVBJUzB6SDhGXzRCQnRIZEhEVTBHcVRpWklNYVVxa1ozWWx6d3FyMGQ0VnlNWmx4RDM0NDBCUGZEaG5FdUVoa1Q5V0FxakJnMGs4MmFEWWNlb2Y3STNLLVJicnlxQXJCY2J4MU1vaXNiVEtSaVNTQzNFdktNOURMQ0xlX1pKOTd0OEZLcHNqN3ZfOW80d3c4SjFBcUlKd21sQ2RyZ3JpcXfSAb8BQVVfeXFMT0dGdE5QTmVRelRfYmhPaWhZcmxMVGs1aEFhM0cySGVrOTJ5SXUxTkx4U0hIVE9JZ3BDV2h5eW14OGxhQ2xPSnlnV0Nxal90cXNHQlEtY203VklJTXFvQkI2TnhxQ0tqNjJBTWxtYTZwMVZobDRBcTY3ZkNsTm9NRTAxdnZjXzNjN0V1Q0JiaENZYnVRWWctUnpmemFyQTRoQ0dYTXdJNFVQcVh3X3AzMUR0cWF1Tnc4b19MdTJIdEk?oc=5",
+        "source": "Wprost",
+        "publishedAt": "2026-12-17T07:10:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxNNjQ1c0xoODFaWjU5MFBna3hsRVlSY2UzaGFuZnZhNVBJUzB6SDhGXzRCQnRIZEhEVTBHcVRpWklNYVVxa1ozWWx6d3FyMGQ0VnlNWmx4RDM0NDBCUGZEaG5FdUVoa1Q5V0FxakJnMGs4MmFEWWNlb2Y3STNLLVJicnlxQXJCY2J4MU1vaXNiVEtSaVNTQzNFdktNOURMQ0xlX1pKOTd0OEZLcHNqN3ZfOW80d3c4SjFBcUlKd21sQ2RyZ3JpcXfSAb8BQVVfeXFMT0dGdE5QTmVRelRfYmhPaWhZcmxMVGs1aEFhM0cySGVrOTJ5SXUxTkx4U0hIVE9JZ3BDV2h5eW14OGxhQ2xPSnlnV0Nxal90cXNHQlEtY203VklJTXFvQkI2TnhxQ0tqNjJBTWxtYTZwMVZobDRBcTY3ZkNsTm9NRTAxdnZjXzNjN0V1Q0JiaENZYnVRWWctUnpmemFyQTRoQ0dYTXdJNFVQcVh3X3AzMUR0cWF1Tnc4b19MdTJIdEk?oc=5\" target=\"_blank\">Ukraina w UE. Bruksela chce otworzyć wszystkie klastry negocjacyjne do końca 2026 r.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wprost</font>"
+      },
+      {
+        "title": "Kosiniak-Kamysz wzywa NATO do \"udowodnienia gotowości\". \"Później cena będzie wyższa\" - Gazeta",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVAyaU5BUFdLMVMtbzZMR29DRmZsay1lZ00xNDJqUjM5dUlUWTY3aEIxejFfaEJmWlJpZUNWRzNkQzJqaldlVW9ZQVVOMGpPZEVBd1JLWm16bDNLYzgwbVhzYW5FWnp5cVpHNjh2MkNHMjJlSGFPMVU0T3RtVVFVOXcwSkdSa0NqTVowLVJuS0pra0xQOEVlWGVTeVZBaURqT25KMzFBdG5tUVB6LXFfRU1xeVJ6RWNDSGtiVWN3?oc=5",
+        "source": "Gazeta",
+        "publishedAt": "2026-12-17T09:19:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxQeVAyaU5BUFdLMVMtbzZMR29DRmZsay1lZ00xNDJqUjM5dUlUWTY3aEIxejFfaEJmWlJpZUNWRzNkQzJqaldlVW9ZQVVOMGpPZEVBd1JLWm16bDNLYzgwbVhzYW5FWnp5cVpHNjh2MkNHMjJlSGFPMVU0T3RtVVFVOXcwSkdSa0NqTVowLVJuS0pra0xQOEVlWGVTeVZBaURqT25KMzFBdG5tUVB6LXFfRU1xeVJ6RWNDSGtiVWN3?oc=5\" target=\"_blank\">Kosiniak-Kamysz wzywa NATO do \"udowodnienia gotowości\". \"Później cena będzie wyższa\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazeta</font>"
+      },
+      {
+        "title": "Inwestycje w bezpieczeństwo i rozwój lokalny. Wojewoda Kujawsko-Pomorski z wizytą w powiatach mogileńskim i radziejowskim - Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVVBpcGNXUHhERmZjODcwVmxzSGtqRnF3NHdwVXFSRGxZV0VvZmpYNENmMWJkbUM5UmJRU0dBMUdpUU5neU5IMzF2MU0weGZkVGtWeHpWVUFySXd4amlybjFQYUJET1EtVGI2MjFJaDFvVWQ4c3c0aVdFSHhJdU91dDJPenVLeHk4bjB5eEFXUHQyOHRjUGFNb2RDaGR1a201MXdkZGk3RUxUcGxxbjhPejhfQWJTdHMwRkNybnhBRDRoTE1DSmh4NTZtNDhVR3Npc3VDQmtMRlZCYW5INDhEWGpzbTBPVENhZWVlSmZsTzB6Y3NocnB3?oc=5",
+        "source": "Gov.pl",
+        "publishedAt": "2026-12-17T07:05:56.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVVBpcGNXUHhERmZjODcwVmxzSGtqRnF3NHdwVXFSRGxZV0VvZmpYNENmMWJkbUM5UmJRU0dBMUdpUU5neU5IMzF2MU0weGZkVGtWeHpWVUFySXd4amlybjFQYUJET1EtVGI2MjFJaDFvVWQ4c3c0aVdFSHhJdU91dDJPenVLeHk4bjB5eEFXUHQyOHRjUGFNb2RDaGR1a201MXdkZGk3RUxUcGxxbjhPejhfQWJTdHMwRkNybnhBRDRoTE1DSmh4NTZtNDhVR3Npc3VDQmtMRlZCYW5INDhEWGpzbTBPVENhZWVlSmZsTzB6Y3NocnB3?oc=5\" target=\"_blank\">Inwestycje w bezpieczeństwo i rozwój lokalny. Wojewoda Kujawsko-Pomorski z wizytą w powiatach mogileńskim i radziejowskim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gov.pl</font>"
+      },
+      {
+        "title": "\"Imponujące\" postępy. Von der Leyen chwali Ukrainę, padła konkretna zapowiedź - Interia Wydarzenia",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONXBKelpwR0liWjRIT0pheUlXRndjczJwYlNoakl6MlBiNE9ScG9jY0loaVBvcml2Nk1FcXlJVmg2c0FSTDdJSUgxLTZCdjJiN2wzdGV6bm5PREc2djkyaEkxbTF6TFhkV3ltWHQ4MkRMVkh3UFVZMjF5WU1ldUVFN0ZxYjRTMElScGNRWWNYMUV5Z2o4bTlubmlhUmF3NGZoLWRqZk10aTI4cG90cVlvM0JR?oc=5",
+        "source": "Interia Wydarzenia",
+        "publishedAt": "2026-12-17T06:08:20.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxONXBKelpwR0liWjRIT0pheUlXRndjczJwYlNoakl6MlBiNE9ScG9jY0loaVBvcml2Nk1FcXlJVmg2c0FSTDdJSUgxLTZCdjJiN2wzdGV6bm5PREc2djkyaEkxbTF6TFhkV3ltWHQ4MkRMVkh3UFVZMjF5WU1ldUVFN0ZxYjRTMElScGNRWWNYMUV5Z2o4bTlubmlhUmF3NGZoLWRqZk10aTI4cG90cVlvM0JR?oc=5\" target=\"_blank\">\"Imponujące\" postępy. Von der Leyen chwali Ukrainę, padła konkretna zapowiedź</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Interia Wydarzenia</font>"
+      },
+      {
+        "title": "Rozpoczął się szczyt UE. Budżet i wsparcie dla Kijowa na stole - Wiadomości Onet",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2lvLWRyVXR3N3N1U1Q0c1A3cmFndklzbUxHZ0ZZc2NkX2FQV1IzNGpUY1AwWHdTOUJyUkhmajk5bGthRjA1MUVwRDRDczVtVjBwbmh2UTVXSEZYX2F1NUJLamNOeWw2ZkFSOVNDcEVwTUtodDdFdk1fd3c5d21sNGF1OHJOYVkwNEpCZXBzUWNKZUdMeHNUVWRTaGlKWVk?oc=5",
+        "source": "Wiadomości Onet",
+        "publishedAt": "2026-12-16T21:53:21.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxOX2lvLWRyVXR3N3N1U1Q0c1A3cmFndklzbUxHZ0ZZc2NkX2FQV1IzNGpUY1AwWHdTOUJyUkhmajk5bGthRjA1MUVwRDRDczVtVjBwbmh2UTVXSEZYX2F1NUJLamNOeWw2ZkFSOVNDcEVwTUtodDdFdk1fd3c5d21sNGF1OHJOYVkwNEpCZXBzUWNKZUdMeHNUVWRTaGlKWVk?oc=5\" target=\"_blank\">Rozpoczął się szczyt UE. Budżet i wsparcie dla Kijowa na stole</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Wiadomości Onet</font>"
+      },
+      {
+        "title": "„Imponujące postępy” Kijowa. Ukraina coraz bliżej Unii Europejskiej - RMF24",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1FPdDdlbXdVOUFDVElOTlM4QlJEODNzNHlzdElMNlR2aXhYc0g4bHpRSlZPcE50ajRmRUswMUJ4cUYxd1ZyZzlaRDBkTDZ2M1Y5R1JHTjc0blU5YS1WT1pNdDdvUFNfR3llOEQ5dFNEbmtpeVBwWEg1dVJJYldxMTV5aGl4bjBNV3ZQZGxzekpkN0hDSENSeWpxQlF3YnVpdWZqYmxuWFl3XzQ3NGZDSg?oc=5",
+        "source": "RMF24",
+        "publishedAt": "2026-12-17T04:53:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOa1FPdDdlbXdVOUFDVElOTlM4QlJEODNzNHlzdElMNlR2aXhYc0g4bHpRSlZPcE50ajRmRUswMUJ4cUYxd1ZyZzlaRDBkTDZ2M1Y5R1JHTjc0blU5YS1WT1pNdDdvUFNfR3llOEQ5dFNEbmtpeVBwWEg1dVJJYldxMTV5aGl4bjBNV3ZQZGxzekpkN0hDSENSeWpxQlF3YnVpdWZqYmxuWFl3XzQ3NGZDSg?oc=5\" target=\"_blank\">„Imponujące postępy” Kijowa. Ukraina coraz bliżej Unii Europejskiej</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">RMF24</font>"
+      },
+      {
+        "title": "Ukraina i Mołdawia bliżej członkostwa w UE. Węgry wycofały sprzeciw - Euronews.com",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGJZNUFaZ0lsVF9PVTdnWnhaZVIxa0xibGtaZDFNWUdMWUdYSW8yWWZ5MTNnSHVDSUpwbWd6azBjcGM3ZU5UdkNvSnJGMVpPQ0M4dXlkNkpkTWZxOFdLTFk4anpfbS02MF9UWUF3T3VjZmJGQjg1bVBWYkppOFpqWTdrcWxTS3dCazZONWtTZUhRekM1dHpzbmJSLVN2MTVoY1pRRmgxb1B1YzRJeWFLMlF3Y1RRLUlQWldEVUtoazVaS00?oc=5",
+        "source": "Euronews.com",
+        "publishedAt": "2026-12-17T06:30:54.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVGJZNUFaZ0lsVF9PVTdnWnhaZVIxa0xibGtaZDFNWUdMWUdYSW8yWWZ5MTNnSHVDSUpwbWd6azBjcGM3ZU5UdkNvSnJGMVpPQ0M4dXlkNkpkTWZxOFdLTFk4anpfbS02MF9UWUF3T3VjZmJGQjg1bVBWYkppOFpqWTdrcWxTS3dCazZONWtTZUhRekM1dHpzbmJSLVN2MTVoY1pRRmgxb1B1YzRJeWFLMlF3Y1RRLUlQWldEVUtoazVaS00?oc=5\" target=\"_blank\">Ukraina i Mołdawia bliżej członkostwa w UE. Węgry wycofały sprzeciw</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Euronews.com</font>"
+      }
+    ],
+    "technologia": [
+      {
+        "title": "72,9% osób kupowało przez internet w ciągu ostatnich 12 miesięcy – GUS - Strefa Inwestorów",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDZWSGlDTUxFRHl1NDdJVjBxYk1YcWNFZXRLWjBfUUMxSlo2Uk10bFcwd2VvQkdJd1k5NkozUldnZHZfeExMWlJoWDJ0ZVkzWVB0NFhjc2xtcDJfbS11eWVtX1RLZWJBZkxiTkVKbXdOeHd1SVV4M1N6em40dDJvald0M1RRdWptR253cGVSamNUaUNPUERrZzdiRVM2RVF4Um45ZWQxTEt3Z1VxN2Ridm5xYnQ?oc=5",
+        "source": "Strefa Inwestorów",
+        "publishedAt": "2026-12-17T06:43:29.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDZWSGlDTUxFRHl1NDdJVjBxYk1YcWNFZXRLWjBfUUMxSlo2Uk10bFcwd2VvQkdJd1k5NkozUldnZHZfeExMWlJoWDJ0ZVkzWVB0NFhjc2xtcDJfbS11eWVtX1RLZWJBZkxiTkVKbXdOeHd1SVV4M1N6em40dDJvald0M1RRdWptR253cGVSamNUaUNPUERrZzdiRVM2RVF4Um45ZWQxTEt3Z1VxN2Ridm5xYnQ?oc=5\" target=\"_blank\">72,9% osób kupowało przez internet w ciągu ostatnich 12 miesięcy – GUS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Strefa Inwestorów</font>"
+      },
+      {
+        "title": "Nowe wytyczne KNF dla banków. Wyższy limit dywidendy i wymóg dotyczący bufora na cyberbezpieczeństwo - pb.pl",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkVoMUtyM01YSDhOUnRib2swYUZHS1JhWVk1WXNHcFM3WGFIa2o0UFcxNTRiOVM5VS1fODZUNHdON0FXa1RwZWtQOUFkUkYxX3FfVFpDdmNsamlYbFJ0TThZdUpGbmI5MlBha0w2b2hBZ3JSWHpWZ3ZycU9SemNnZ2l6NWRLcVY0V2xHNVRWeFpEWFJweDBGNFIzYXkxcTdTTEl1Zjl5S2lldk9xaTJldzJ4TnBuWW5wV2VLempaVVhXZkU?oc=5",
+        "source": "pb.pl",
+        "publishedAt": "2026-12-17T08:32:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNkVoMUtyM01YSDhOUnRib2swYUZHS1JhWVk1WXNHcFM3WGFIa2o0UFcxNTRiOVM5VS1fODZUNHdON0FXa1RwZWtQOUFkUkYxX3FfVFpDdmNsamlYbFJ0TThZdUpGbmI5MlBha0w2b2hBZ3JSWHpWZ3ZycU9SemNnZ2l6NWRLcVY0V2xHNVRWeFpEWFJweDBGNFIzYXkxcTdTTEl1Zjl5S2lldk9xaTJldzJ4TnBuWW5wV2VLempaVVhXZkU?oc=5\" target=\"_blank\">Nowe wytyczne KNF dla banków. Wyższy limit dywidendy i wymóg dotyczący bufora na cyberbezpieczeństwo</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">pb.pl</font>"
+      },
+      {
+        "title": "Liczniki zdalnego odczytu a cyberbezpieczeństwo energetyki - StockWatch.pl",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLWU4bURfNUFscWppWXIybU9sSm1LY3l2Mzh2YXdabzFYd3pUYUEyMU9Ed1BFLTI3Unp3bVE2MTRfVTFSa0dqY3hsVjA4d3JSVkxTSkwyQW1nR2ZuaFpDZ3l2eFQtTk8wNFpTVXlyblJneU9GQmV1ek1OOXhaUXA0M3BqNXVrcng1NXVGNGtjZEhFZWJUbmZseEhQOUJzRmhfUDZxdzZISzg5dnoyRWNyMzc4Tk1ER3lFbEsxSFVOTGhqbTlXN1ZaeExNclhKV2ZIb3Y0bg?oc=5",
+        "source": "StockWatch.pl",
+        "publishedAt": "2026-12-17T09:00:09.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxQLWU4bURfNUFscWppWXIybU9sSm1LY3l2Mzh2YXdabzFYd3pUYUEyMU9Ed1BFLTI3Unp3bVE2MTRfVTFSa0dqY3hsVjA4d3JSVkxTSkwyQW1nR2ZuaFpDZ3l2eFQtTk8wNFpTVXlyblJneU9GQmV1ek1OOXhaUXA0M3BqNXVrcng1NXVGNGtjZEhFZWJUbmZseEhQOUJzRmhfUDZxdzZISzg5dnoyRWNyMzc4Tk1ER3lFbEsxSFVOTGhqbTlXN1ZaeExNclhKV2ZIb3Y0bg?oc=5\" target=\"_blank\">Liczniki zdalnego odczytu a cyberbezpieczeństwo energetyki</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">StockWatch.pl</font>"
+      },
+      {
+        "title": "Ochrona zdrowia potrzebuje nowych kompetencji. Rusza pięć kierunków studiów podyplomowych - PolitykaZdrowotna.com",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80RGJyTEhVbmd1cmdBMU4xMG5ZSUpOWDFXYUs1cmhFYkdsMlFKcWpiN3RDV2RBVlplSzNueHJoZGItbmo2M181RmpILVY5RkpSWXdGQ2lJeG9TTVNHanVjWmpGekduaXJpSGsxOXJjSEF3SmhxT0E?oc=5",
+        "source": "PolitykaZdrowotna.com",
+        "publishedAt": "2026-12-17T09:30:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE80RGJyTEhVbmd1cmdBMU4xMG5ZSUpOWDFXYUs1cmhFYkdsMlFKcWpiN3RDV2RBVlplSzNueHJoZGItbmo2M181RmpILVY5RkpSWXdGQ2lJeG9TTVNHanVjWmpGekduaXJpSGsxOXJjSEF3SmhxT0E?oc=5\" target=\"_blank\">Ochrona zdrowia potrzebuje nowych kompetencji. Rusza pięć kierunków studiów podyplomowych</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PolitykaZdrowotna.com</font>"
+      },
+      {
+        "title": "Mount Everest w środku Polski? Przed świętami ruszyła akcja, która porwała internet - Strefa Biznesu",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjhhY1VNM3RBRnZVRVZaczJVUWFZbkpsYy14blRvdWpZRlFQbUNpaDc0eWdseFV0eEItcEF5Y1RBSDJQdUM3QUVjem02RWpNNDZmT25WVDZ4RVhKQ3J1dkhjd25mRGJsM3NBMFVwMktJQ0hPby1oWDU2cTNrLUkzbHp1OTA5X1MzZ1BYRFdfbmZKcFVOOERlMDROWUM4LU5oellLeDlJTUZMWHdOWTl1QXowek1mV1lmUEEzTnc1bVo?oc=5",
+        "source": "Strefa Biznesu",
+        "publishedAt": "2026-12-17T08:52:10.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZjhhY1VNM3RBRnZVRVZaczJVUWFZbkpsYy14blRvdWpZRlFQbUNpaDc0eWdseFV0eEItcEF5Y1RBSDJQdUM3QUVjem02RWpNNDZmT25WVDZ4RVhKQ3J1dkhjd25mRGJsM3NBMFVwMktJQ0hPby1oWDU2cTNrLUkzbHp1OTA5X1MzZ1BYRFdfbmZKcFVOOERlMDROWUM4LU5oellLeDlJTUZMWHdOWTl1QXowek1mV1lmUEEzTnc1bVo?oc=5\" target=\"_blank\">Mount Everest w środku Polski? Przed świętami ruszyła akcja, która porwała internet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Strefa Biznesu</font>"
+      },
+      {
+        "title": "Klikom.net: udowadniamy, że szybki internet w Starachowicach może być tani - - TELKO.in",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmxvZTZBMXhHSU5NSkp6ZnF5Zi1hVHlHbUJlM081SFNUNjJ5MWJrd1I3U0t1ZGZrMExGMHZ3el9Vcl9lSVBoQlJCaThSLW5SQjdYSjI4RjZRTV9CeGUwSXZENk5aNTdKNmZ2NEhOUzlmWXJ0ZDU0d0xNb3loY3hVbEljOTBDZ25fMWVDbjNMMVNYMllOeTFwRg?oc=5",
+        "source": "- TELKO.in",
+        "publishedAt": "2026-12-17T03:39:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNVmxvZTZBMXhHSU5NSkp6ZnF5Zi1hVHlHbUJlM081SFNUNjJ5MWJrd1I3U0t1ZGZrMExGMHZ3el9Vcl9lSVBoQlJCaThSLW5SQjdYSjI4RjZRTV9CeGUwSXZENk5aNTdKNmZ2NEhOUzlmWXJ0ZDU0d0xNb3loY3hVbEljOTBDZ25fMWVDbjNMMVNYMllOeTFwRg?oc=5\" target=\"_blank\">Klikom.net: udowadniamy, że szybki internet w Starachowicach może być tani</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">- TELKO.in</font>"
+      },
+      {
+        "title": "NASK na gali Business Insider Awards. Cyberbezpieczeństwo w centrum rozmów o biznesie - NASK – Państwowy Instytut Badawczy",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnV5ZGJPeUZYMGZlWFEzcm5ldUxNNGs4QXlvZFFCYnlUZnNmb3UwQktYLVRyREtFbkpORTVFbjRRYmFpRERlajlwVV8xODJBSjFPeTZMcEFLb2xjNDdWaFFHZTlVbTNvcWR4YVpDMXk4UjAtMFNHTG16ODU1Q190RVEycjVHTk1zVW1zWnp1Rmw3eHdQVV9OODVoQXFVLU5icGpva1hkbFI4bmhiUDZRekxObGlHbG8?oc=5",
+        "source": "NASK – Państwowy Instytut Badawczy",
+        "publishedAt": "2026-12-17T01:00:45.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnV5ZGJPeUZYMGZlWFEzcm5ldUxNNGs4QXlvZFFCYnlUZnNmb3UwQktYLVRyREtFbkpORTVFbjRRYmFpRERlajlwVV8xODJBSjFPeTZMcEFLb2xjNDdWaFFHZTlVbTNvcWR4YVpDMXk4UjAtMFNHTG16ODU1Q190RVEycjVHTk1zVW1zWnp1Rmw3eHdQVV9OODVoQXFVLU5icGpva1hkbFI4bmhiUDZRekxObGlHbG8?oc=5\" target=\"_blank\">NASK na gali Business Insider Awards. Cyberbezpieczeństwo w centrum rozmów o biznesie</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">NASK – Państwowy Instytut Badawczy</font>"
+      },
+      {
+        "title": "LG dodaje czwarty kolor - nowa technologia w telewizorach - GSMonLine",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmE5ZjI2d0hYQldIRVo1NWlyWGwwdU04MHRhLW5qQlF1V2VVQ010NjNVZU1ORlZOaV9FdGxQMHF1TVJ0VzNpc2t1Sk1IeWZDWUhqeGxibmFwTUtjaVNvbWZXeEQwOXcyOEtxZlBNeUJCTURYZEVmYS0zaG51QnhfajBvbXpEQkg1a3lzQ01n?oc=5",
+        "source": "GSMonLine",
+        "publishedAt": "2026-12-17T09:52:06.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQTmE5ZjI2d0hYQldIRVo1NWlyWGwwdU04MHRhLW5qQlF1V2VVQ010NjNVZU1ORlZOaV9FdGxQMHF1TVJ0VzNpc2t1Sk1IeWZDWUhqeGxibmFwTUtjaVNvbWZXeEQwOXcyOEtxZlBNeUJCTURYZEVmYS0zaG51QnhfajBvbXpEQkg1a3lzQ01n?oc=5\" target=\"_blank\">LG dodaje czwarty kolor - nowa technologia w telewizorach</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">GSMonLine</font>"
+      },
+      {
+        "title": "IX Forum Firm Rodzinnych „Forbes Polska”. Sukcesja i cyberbezpieczeństwo w centrum uwagi - Forbes",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRl9tRXhNUlNuN3czaVI5dVYzMzlZVWNNOG9MbVlkX212UXVBdmM3bXZ4V3RKY044SlpfMkdpb1BKeGZZMFp6enNjVzRWcjU1YXI0RnFHTHZmNHhieW1hQTRIZXRXcXB3WXlhcG5SM1hIdm1Tb1d1U3pGTnpmTTF2QU4xZWZNbDY2dE5USzY2MHlNSEt2elY3aGw1djV1aGc5V2tWZDl5UDAtYzNZVVo4SlBCZEpMa0c4azhZbDFzOA?oc=5",
+        "source": "Forbes",
+        "publishedAt": "2026-12-17T06:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQRl9tRXhNUlNuN3czaVI5dVYzMzlZVWNNOG9MbVlkX212UXVBdmM3bXZ4V3RKY044SlpfMkdpb1BKeGZZMFp6enNjVzRWcjU1YXI0RnFHTHZmNHhieW1hQTRIZXRXcXB3WXlhcG5SM1hIdm1Tb1d1U3pGTnpmTTF2QU4xZWZNbDY2dE5USzY2MHlNSEt2elY3aGw1djV1aGc5V2tWZDl5UDAtYzNZVVo4SlBCZEpMa0c4azhZbDFzOA?oc=5\" target=\"_blank\">IX Forum Firm Rodzinnych „Forbes Polska”. Sukcesja i cyberbezpieczeństwo w centrum uwagi</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Forbes</font>"
+      },
+      {
+        "title": "Żółto-niebieskie wstążki już niemodne. Politycy oddali internet kremlowskim farmom - Rzeczpospolita",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXk5T1FvQjl0aHVmUjRqQUJjakhMQjg3ajJmT2dvREhmc1A2d1VTdTZMVllXdE9SSEg0TGUtRkdFWXpHYTVIZE44Y0dNVkxZbVF2R2hFc2tPTURWNXRWOEFjS1lyMHpEb2Foem1DVi1EbF9VV0Flc28zN1JEejZBbFRWYURSaGR4cE5KSGJEOUlocW8zeVA1UTFQNlZweUZaYl80ZXZNOXNKRjFBRjVqRGwwVWI5OHRv?oc=5",
+        "source": "Rzeczpospolita",
+        "publishedAt": "2026-12-17T03:08:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRXk5T1FvQjl0aHVmUjRqQUJjakhMQjg3ajJmT2dvREhmc1A2d1VTdTZMVllXdE9SSEg0TGUtRkdFWXpHYTVIZE44Y0dNVkxZbVF2R2hFc2tPTURWNXRWOEFjS1lyMHpEb2Foem1DVi1EbF9VV0Flc28zN1JEejZBbFRWYURSaGR4cE5KSGJEOUlocW8zeVA1UTFQNlZweUZaYl80ZXZNOXNKRjFBRjVqRGwwVWI5OHRv?oc=5\" target=\"_blank\">Żółto-niebieskie wstążki już niemodne. Politycy oddali internet kremlowskim farmom</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rzeczpospolita</font>"
+      },
+      {
+        "title": "Niedawno śmiał się z tego internet. Dziś mieszkańcom Gostynia nie jest już do śmiechu - Gostyn24",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHk3V2szZkwzWmJkTGFsUTRPSVlaWWtuRDNRd2huZnFYdjRTLUswNW4zSmdJVmZob0xpLUhTLWRsQlI3R1pIRUw3RGw1M190TGNfZVAxNlpnZ2pTWnBGMzVDXzZ4VzZZWUdqN3RkemZDbkZCc2JKRC0yWmg4WXl6QW8ya3ZzN3ZCSF9acTRsQ01ULXNHbkxTOE40VXV6RGdMbFkzUmF0cUtZd2hERnJlN0FmZWhYVlVVODZjc3ZpVQ?oc=5",
+        "source": "Gostyn24",
+        "publishedAt": "2026-12-17T08:28:55.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxPcHk3V2szZkwzWmJkTGFsUTRPSVlaWWtuRDNRd2huZnFYdjRTLUswNW4zSmdJVmZob0xpLUhTLWRsQlI3R1pIRUw3RGw1M190TGNfZVAxNlpnZ2pTWnBGMzVDXzZ4VzZZWUdqN3RkemZDbkZCc2JKRC0yWmg4WXl6QW8ya3ZzN3ZCSF9acTRsQ01ULXNHbkxTOE40VXV6RGdMbFkzUmF0cUtZd2hERnJlN0FmZWhYVlVVODZjc3ZpVQ?oc=5\" target=\"_blank\">Niedawno śmiał się z tego internet. Dziś mieszkańcom Gostynia nie jest już do śmiechu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gostyn24</font>"
+      },
+      {
+        "title": "Memy na temat zimy. Internet znowu nie ma litości - Express Ilustrowany",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVSb0NiUVFtaUwtVEdCU0Ftb2VKX2FJQkxnbklYYnRUSmo1bUhWclR0M2FoSFRNV3Fid3JCLVdfZjdmZHJ1dW5FVVlVQ240U0pYVHJEcWdJWnlHV052QjhHZ2xzYi0yWGhib21fSXZkd05QYWgxZXBnNHdPaEtISEUxWXgwRlo3UXJnQTdfb1RvTEF6aTZmWVpxaw?oc=5",
+        "source": "Express Ilustrowany",
+        "publishedAt": "2026-12-17T06:42:50.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWVSb0NiUVFtaUwtVEdCU0Ftb2VKX2FJQkxnbklYYnRUSmo1bUhWclR0M2FoSFRNV3Fid3JCLVdfZjdmZHJ1dW5FVVlVQ240U0pYVHJEcWdJWnlHV052QjhHZ2xzYi0yWGhib21fSXZkd05QYWgxZXBnNHdPaEtISEUxWXgwRlo3UXJnQTdfb1RvTEF6aTZmWVpxaw?oc=5\" target=\"_blank\">Memy na temat zimy. Internet znowu nie ma litości</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Express Ilustrowany</font>"
+      }
+    ],
+    "ai": [
+      {
+        "title": "ARTEX. Automatyczne włamania za pomocą AI. Pokazy, praktyka, rekomendacje ochrony - Gov.pl",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0VLM1E4U3hIOURWNDlCRWw3cEdBTlRqYTlLcXlIYlBRMU1UY2JQTkRLSnpMQl83YlMzV2ZKZlAtZFd4WkRGTm1RZ3BlWEdBOW80Q18telFXUVB0NnhoWEItVjcyQ3F1WkpZMW9xRzQwVjRSaFE0b19DQkwydE4wWWNOWUdvUElJQWlYU0doRE1heWJFeFkxMW5waTM1QVg3V3pSVERDYUhYbGlpVDB4akNn?oc=5",
+        "source": "Gov.pl",
+        "publishedAt": "2026-12-17T09:45:43.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNU0VLM1E4U3hIOURWNDlCRWw3cEdBTlRqYTlLcXlIYlBRMU1UY2JQTkRLSnpMQl83YlMzV2ZKZlAtZFd4WkRGTm1RZ3BlWEdBOW80Q18telFXUVB0NnhoWEItVjcyQ3F1WkpZMW9xRzQwVjRSaFE0b19DQkwydE4wWWNOWUdvUElJQWlYU0doRE1heWJFeFkxMW5waTM1QVg3V3pSVERDYUhYbGlpVDB4akNn?oc=5\" target=\"_blank\">ARTEX. Automatyczne włamania za pomocą AI. Pokazy, praktyka, rekomendacje ochrony</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gov.pl</font>"
+      },
+      {
+        "title": "ARES Shield AI zmierza w kierunku NewConnect. Spółka pozyskała ponad 3 mln zł - MamBiznes.pl",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRpMDBnWVVpbEx3UmJZOHlYRXFLYjUyT1ZRdmdESkMxZDNuS3p5cWFSRjJCX1d6b3lRem41UlBOUVlVWDd5aGZuN0t4ZTZSMHkxNklBNngzVTJiM3BtUG84X1NmczdBdGpoRlEwSGZKdjZ6Vm9yTzQ2bEVCOElXWWRNZkU2R1NFSHdCS0JLOURud0hMYUFFTnZDOU9acTRiYWN6bGln?oc=5",
+        "source": "MamBiznes.pl",
+        "publishedAt": "2026-12-17T09:27:50.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMipgFBVV95cUxQZzRpMDBnWVVpbEx3UmJZOHlYRXFLYjUyT1ZRdmdESkMxZDNuS3p5cWFSRjJCX1d6b3lRem41UlBOUVlVWDd5aGZuN0t4ZTZSMHkxNklBNngzVTJiM3BtUG84X1NmczdBdGpoRlEwSGZKdjZ6Vm9yTzQ2bEVCOElXWWRNZkU2R1NFSHdCS0JLOURud0hMYUFFTnZDOU9acTRiYWN6bGln?oc=5\" target=\"_blank\">ARES Shield AI zmierza w kierunku NewConnect. Spółka pozyskała ponad 3 mln zł</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">MamBiznes.pl</font>"
+      },
+      {
+        "title": "Rekordowa kara dla Google za udostępnianie dzieciom narzędzi AI - BBC",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcG91ZzhUUE5MVGxPY2szYUNMLV9OY0ZPTTFncFgzM3NRcV9VMkl0YlRST1RRenBhWTYwaUNGNldxcUlPU3VYdU50akVCZlpkbnV1QzhpSWJHdG51b3fSAWNBVV95cUxOSUV3MXA4NVJVTEJDOWV6czlFa0ZpVW1pTVJtdkVlTUVpMWRvTUQ0czJoY1JrcWkwdU9Ta09ZRE1FLWNwZHpEdk1aUjNiSjF3OG5qazR4WDlGYUNXcjlpTTFSMDA?oc=5",
+        "source": "BBC",
+        "publishedAt": "2026-12-17T10:43:31.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcG91ZzhUUE5MVGxPY2szYUNMLV9OY0ZPTTFncFgzM3NRcV9VMkl0YlRST1RRenBhWTYwaUNGNldxcUlPU3VYdU50akVCZlpkbnV1QzhpSWJHdG51b3fSAWNBVV95cUxOSUV3MXA4NVJVTEJDOWV6czlFa0ZpVW1pTVJtdkVlTUVpMWRvTUQ0czJoY1JrcWkwdU9Ta09ZRE1FLWNwZHpEdk1aUjNiSjF3OG5qazR4WDlGYUNXcjlpTTFSMDA?oc=5\" target=\"_blank\">Rekordowa kara dla Google za udostępnianie dzieciom narzędzi AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">BBC</font>"
+      },
+      {
+        "title": "Wikipedia karmi sztuczną inteligencję. Czy sztuczna inteligencja karmi Wikipedię? - Krytyka Polityczna",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEtpWWNjV0d2WUFGYTN0UmkwOUp1cTJCdU5PaHRrclRTdnN3UER5UmVkSDJybVFMaThrUkd4YjcydnJVODZfWWs2cEJuTjRtMlg3Qm9ZNTVXUE5MbDZyYWJnaFFhLTdVaDZ5RE1OZDQ2aTlGcjh5R3ZjNGRQOGlleU95MmpFcUE?oc=5",
+        "source": "Krytyka Polityczna",
+        "publishedAt": "2026-12-17T05:15:32.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOTEtpWWNjV0d2WUFGYTN0UmkwOUp1cTJCdU5PaHRrclRTdnN3UER5UmVkSDJybVFMaThrUkd4YjcydnJVODZfWWs2cEJuTjRtMlg3Qm9ZNTVXUE5MbDZyYWJnaFFhLTdVaDZ5RE1OZDQ2aTlGcjh5R3ZjNGRQOGlleU95MmpFcUE?oc=5\" target=\"_blank\">Wikipedia karmi sztuczną inteligencję. Czy sztuczna inteligencja karmi Wikipedię?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Krytyka Polityczna</font>"
+      },
+      {
+        "title": "Bańka na rynku AI jest blisko? Powrotu do przeszłości już nie będzie - Klub Jagielloński",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNamRxVkdmaE5NTFFvTEpRcDdmbENpczNSakVFZlN0aFd1aUxtUHVjaVloMFNzRnV0YlZJeVU5bzZoOU9FYllBVnF0MnpQRHR5UlZWTDBBRWl3N0NZMWh4QXRLNjFKeUdoREFhZGhyaHlwRFJCaDJJRlNZRjFlS09Hc2FrT0tXMnVuVUxsSTJyakpIZzY5eGMxem5HcHBCb1BjTTFRalNkVFplWE01cXZuTw?oc=5",
+        "source": "Klub Jagielloński",
+        "publishedAt": "2026-12-17T06:54:52.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNamRxVkdmaE5NTFFvTEpRcDdmbENpczNSakVFZlN0aFd1aUxtUHVjaVloMFNzRnV0YlZJeVU5bzZoOU9FYllBVnF0MnpQRHR5UlZWTDBBRWl3N0NZMWh4QXRLNjFKeUdoREFhZGhyaHlwRFJCaDJJRlNZRjFlS09Hc2FrT0tXMnVuVUxsSTJyakpIZzY5eGMxem5HcHBCb1BjTTFRalNkVFplWE01cXZuTw?oc=5\" target=\"_blank\">Bańka na rynku AI jest blisko? Powrotu do przeszłości już nie będzie</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Klub Jagielloński</font>"
+      },
+      {
+        "title": "To urządzenie korzystające z AI ma ostrzegać przed uszkodzeniem nerek - Komputer Świat",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOUJ4RU8xbG1VUFdvdW5GQnFTT2ZMaFVsamxnVXBja2U2aDJFRkVWZGdhVXZ1LWhZb1NxNFRiMUc1QW90TTlzdmFkMll2QlRIV3ctdFd5bVRwd3ZrTTZ0TWxEWHhmemhtMGVJcklvMFpibW5pUFJuaFU4LWUtMms5bjBYcTFrYzBJcXMySTRtOFRLSFpTOEdBNXZ6cXhWNlNxWXI4b2V4d015Z1FkNjJzWEhkMjVJc25xV3M3NlJEaWZleUh6SWJSdUpxQjFmbHpfcEwtQm1veTE4M0I0N2c?oc=5",
+        "source": "Komputer Świat",
+        "publishedAt": "2026-12-17T07:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOUJ4RU8xbG1VUFdvdW5GQnFTT2ZMaFVsamxnVXBja2U2aDJFRkVWZGdhVXZ1LWhZb1NxNFRiMUc1QW90TTlzdmFkMll2QlRIV3ctdFd5bVRwd3ZrTTZ0TWxEWHhmemhtMGVJcklvMFpibW5pUFJuaFU4LWUtMms5bjBYcTFrYzBJcXMySTRtOFRLSFpTOEdBNXZ6cXhWNlNxWXI4b2V4d015Z1FkNjJzWEhkMjVJc25xV3M3NlJEaWZleUh6SWJSdUpxQjFmbHpfcEwtQm1veTE4M0I0N2c?oc=5\" target=\"_blank\">To urządzenie korzystające z AI ma ostrzegać przed uszkodzeniem nerek</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Komputer Świat</font>"
+      },
+      {
+        "title": "Raport BCG: klient zostaje, pieniądze odchodzą. AI zmienia bankowość - Gazeta Prawna",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcG0yQVJBNkxJUmdXN0xiVlhYUXJRdTg1WjJvSFNLSE15OFd4Y0dNZDF0RDRnSHpydmxxaGUxNFdKbmduOUtEZ3V1RnM2Zy1xQkJuMGRQNU5FZ3FJMkRONDl0ZnN0MEstV0JxRW5sclkwT3NnejVMSHg1S3RoNE9ERHdnRG9UR1JmWjJjQ21fVHlocW5ac29hRDR5czJtaEZTVjB2T0JJN1ZJUzlOQ1BjRHd1RndkRTZNbHJoRnNSdnFPU2llNkNQWWU5YWJvVXV2QnVDWWZFakYtVGNL?oc=5",
+        "source": "Gazeta Prawna",
+        "publishedAt": "2026-12-17T07:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcG0yQVJBNkxJUmdXN0xiVlhYUXJRdTg1WjJvSFNLSE15OFd4Y0dNZDF0RDRnSHpydmxxaGUxNFdKbmduOUtEZ3V1RnM2Zy1xQkJuMGRQNU5FZ3FJMkRONDl0ZnN0MEstV0JxRW5sclkwT3NnejVMSHg1S3RoNE9ERHdnRG9UR1JmWjJjQ21fVHlocW5ac29hRDR5czJtaEZTVjB2T0JJN1ZJUzlOQ1BjRHd1RndkRTZNbHJoRnNSdnFPU2llNkNQWWU5YWJvVXV2QnVDWWZFakYtVGNL?oc=5\" target=\"_blank\">Raport BCG: klient zostaje, pieniądze odchodzą. AI zmienia bankowość</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gazeta Prawna</font>"
+      },
+      {
+        "title": "Google Lyria 4. Sztuczna inteligencja przestaje być generatorem piosenek, a staje się współproducentem - iMagazine",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNejJVaUpfNVU0ZEVvVHVjdXMzNlV1aUZrLUFTWEhnYy1zRVNFR1V3V0NWaHpsQjQtbUo5YjY2TnlqNzhrYVBaVlN6YUcxbDVlR1dEaTQzWlpHckxEdWN0Z3ZSNm45eWNKTzQ1WEJLWTh2TVprZlNQUWFvQjJkZHQwRjRZMA?oc=5",
+        "source": "iMagazine",
+        "publishedAt": "2026-12-17T10:00:40.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxNejJVaUpfNVU0ZEVvVHVjdXMzNlV1aUZrLUFTWEhnYy1zRVNFR1V3V0NWaHpsQjQtbUo5YjY2TnlqNzhrYVBaVlN6YUcxbDVlR1dEaTQzWlpHckxEdWN0Z3ZSNm45eWNKTzQ1WEJLWTh2TVprZlNQUWFvQjJkZHQwRjRZMA?oc=5\" target=\"_blank\">Google Lyria 4. Sztuczna inteligencja przestaje być generatorem piosenek, a staje się współproducentem</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">iMagazine</font>"
+      },
+      {
+        "title": "Polacy coraz chętniej korzystają z AI. Nowe dane GUS - XYZ",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTJKLUNuYnF2X05Db1RRVmp1eXlBRlpBcFZXcG5lVmp5NTVRQkxpN2JRRVpMbFRkc3ZLd3RGbVhmbEQxUHBEenljbDN5OWtyb1RjX2M3NDc2WUhLU1hEamxhLXhPc0VSYkh5ODFFeXVpU0dXTmRVa2c0dkhiNmZDZUR5bERDbEdVcXc?oc=5",
+        "source": "XYZ",
+        "publishedAt": "2026-12-17T09:12:52.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQRTJKLUNuYnF2X05Db1RRVmp1eXlBRlpBcFZXcG5lVmp5NTVRQkxpN2JRRVpMbFRkc3ZLd3RGbVhmbEQxUHBEenljbDN5OWtyb1RjX2M3NDc2WUhLU1hEamxhLXhPc0VSYkh5ODFFeXVpU0dXTmRVa2c0dkhiNmZDZUR5bERDbEdVcXc?oc=5\" target=\"_blank\">Polacy coraz chętniej korzystają z AI. Nowe dane GUS</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">XYZ</font>"
+      },
+      {
+        "title": "Młodzież masowo korzysta z AI w nauce. Konieczne zmiany w edukacji i szkolenia dla nauczycieli - Newseria BIZNES",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9pbHZoU0pSczlUVnh3RU8wdVJlcFFZN2d4dW5HWTlmNFFDSGZRVDZyd2Q5aHhLU2ViMHZhRjMyek9WaFRwZFRld2lDN0U1NkpuUVFmemliQXQxSWtIemtxS01YRU1pNjVOajEzaXZVTVhQRVd1bWc?oc=5",
+        "source": "Newseria BIZNES",
+        "publishedAt": "2026-12-17T05:15:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9pbHZoU0pSczlUVnh3RU8wdVJlcFFZN2d4dW5HWTlmNFFDSGZRVDZyd2Q5aHhLU2ViMHZhRjMyek9WaFRwZFRld2lDN0U1NkpuUVFmemliQXQxSWtIemtxS01YRU1pNjVOajEzaXZVTVhQRVd1bWc?oc=5\" target=\"_blank\">Młodzież masowo korzysta z AI w nauce. Konieczne zmiany w edukacji i szkolenia dla nauczycieli</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Newseria BIZNES</font>"
+      },
+      {
+        "title": "Kamera w laptopie i AI wystarczyły, aby poznać hasło do smartfonu - Zero.pl",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkc4MXlQUXJnWmxNSWdRYUNYT0ZEMzU1ZFVwcFd2Ny0zWW1CQ1QzODV6UGxxTkl3NWkwMDlwLVRzRVAxMkVKMk9XV1ExZHdzcWxsQ19GalRUUFNyTG1PTXpaNERwR2M2RC16NFM4Mnd2LTNwYVNTNzZkcjFUTUNWdzNxX09QNmhJUVlPemxDWDZ3ZGI3UFhNcA?oc=5",
+        "source": "Zero.pl",
+        "publishedAt": "2026-12-17T09:46:54.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxQbkc4MXlQUXJnWmxNSWdRYUNYT0ZEMzU1ZFVwcFd2Ny0zWW1CQ1QzODV6UGxxTkl3NWkwMDlwLVRzRVAxMkVKMk9XV1ExZHdzcWxsQ19GalRUUFNyTG1PTXpaNERwR2M2RC16NFM4Mnd2LTNwYVNTNzZkcjFUTUNWdzNxX09QNmhJUVlPemxDWDZ3ZGI3UFhNcA?oc=5\" target=\"_blank\">Kamera w laptopie i AI wystarczyły, aby poznać hasło do smartfonu</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Zero.pl</font>"
+      },
+      {
+        "title": "Rynek paliw w Polsce: Orlen inwestuje w polską spółkę rozwijającą technologię AI - e-petrol.pl",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1A5SkhTaml4bXFES09kcjBIcjJWUHhJOWVtXzk5OWI4eXJZX1o3dmdfeWZ3SVN0b003RlZST21DRWJtY3VROG5tSHhvU2k2ZFFCa1lyYUdKSUdJdkhsTlpSUGllY3RzSWVpWVk5c2p2bFpBMjM1NG9yZW9COHZtNVNBMEFIVTQxYXdyUm9oVjkxRGVQWS1XN21jSkZ6MkNyRGc0cGJKY25sZzg?oc=5",
+        "source": "e-petrol.pl",
+        "publishedAt": "2026-12-17T07:54:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxQN1A5SkhTaml4bXFES09kcjBIcjJWUHhJOWVtXzk5OWI4eXJZX1o3dmdfeWZ3SVN0b003RlZST21DRWJtY3VROG5tSHhvU2k2ZFFCa1lyYUdKSUdJdkhsTlpSUGllY3RzSWVpWVk5c2p2bFpBMjM1NG9yZW9COHZtNVNBMEFIVTQxYXdyUm9oVjkxRGVQWS1XN21jSkZ6MkNyRGc0cGJKY25sZzg?oc=5\" target=\"_blank\">Rynek paliw w Polsce: Orlen inwestuje w polską spółkę rozwijającą technologię AI</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">e-petrol.pl</font>"
+      }
+    ],
+    "zdrowie": [
+      {
+        "title": "Przystanek Zdrowia w Łasku – profilaktyka i troska o zdrowie - Urząd Miejski w Łasku",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjhheWFnNUs2M3lmaklKOHBUV1hpUld4OV96c0NWWTMydmh2ZkdnbFdpN2xnVER2N0pzNjNtRGRCTDMzNDJWTmVaY2U2ZDZUNDZJMUlWRURuVUFiQk5QcTN2Mi14ZG1lMTEza0UxT01KY0FDbnZvbUR1aXdsQlVuRUVxRUVKZkdEdE0tdw?oc=5",
+        "source": "Urząd Miejski w Łasku",
+        "publishedAt": "2026-12-17T08:17:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNVjhheWFnNUs2M3lmaklKOHBUV1hpUld4OV96c0NWWTMydmh2ZkdnbFdpN2xnVER2N0pzNjNtRGRCTDMzNDJWTmVaY2U2ZDZUNDZJMUlWRURuVUFiQk5QcTN2Mi14ZG1lMTEza0UxT01KY0FDbnZvbUR1aXdsQlVuRUVxRUVKZkdEdE0tdw?oc=5\" target=\"_blank\">Przystanek Zdrowia w Łasku – profilaktyka i troska o zdrowie</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Urząd Miejski w Łasku</font>"
+      },
+      {
+        "title": "Na co jeszcze stać NFZ? Ponad 9 mld zł nierozliczonych nadwykonań, szpitale mówią o dramacie - Rynek Zdrowia",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcllFTmV2ZWJ5RDhVU3hYajRKSjB5OTJucE5MZjVrem84VFlwcEVDLXl4bU1QUWs5RVVZVzhwV3JZUW9qWGd1dzV1VThZVnIzOHpIcWh4VGFxUXVVV3oyTjdBemg2b1dBSTZrOWlLTWNBSEhBRzZ0cEtBLW9QZzMyTzc3WWw3dzBzMjE4b1R2SUItYk9HWW9RS1pVcTdqOHpaU3A5WmpsYUx1cHJMN1ctV2ZEWU92YWtnZElCTzNUMGsza0x5NXpaMGh2cFpIeC0yR180S0JqcXdMa1VDbU1McTBoc3ZOSHlVS0E?oc=5",
+        "source": "Rynek Zdrowia",
+        "publishedAt": "2026-12-17T05:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcllFTmV2ZWJ5RDhVU3hYajRKSjB5OTJucE5MZjVrem84VFlwcEVDLXl4bU1QUWs5RVVZVzhwV3JZUW9qWGd1dzV1VThZVnIzOHpIcWh4VGFxUXVVV3oyTjdBemg2b1dBSTZrOWlLTWNBSEhBRzZ0cEtBLW9QZzMyTzc3WWw3dzBzMjE4b1R2SUItYk9HWW9RS1pVcTdqOHpaU3A5WmpsYUx1cHJMN1ctV2ZEWU92YWtnZElCTzNUMGsza0x5NXpaMGh2cFpIeC0yR180S0JqcXdMa1VDbU1McTBoc3ZOSHlVS0E?oc=5\" target=\"_blank\">Na co jeszcze stać NFZ? Ponad 9 mld zł nierozliczonych nadwykonań, szpitale mówią o dramacie</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Rynek Zdrowia</font>"
+      },
+      {
+        "title": "Wiedza z bogatym pakietem doświadczeń - Ekspert - Gastrologia - Medycyna Praktyczna",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTF9sRlIyWEYxaDhUVWx1MG1TMFZVOXlOQ3hRSTZfQUh1c1JPY1FfWkc2M1M5d0dib0ctczByR20yMmVPcEJKWE1yN19NX2d0anYwTGhRaDRCdUs3Ymczdnp0T1E1YThlUVhpY0c1RVBFaVJVY1ZNdGM5YXdsVnZZN1I1cDR1THVPZEE?oc=5",
+        "source": "Medycyna Praktyczna",
+        "publishedAt": "2026-12-17T10:01:56.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxPTF9sRlIyWEYxaDhUVWx1MG1TMFZVOXlOQ3hRSTZfQUh1c1JPY1FfWkc2M1M5d0dib0ctczByR20yMmVPcEJKWE1yN19NX2d0anYwTGhRaDRCdUs3Ymczdnp0T1E1YThlUVhpY0c1RVBFaVJVY1ZNdGM5YXdsVnZZN1I1cDR1THVPZEE?oc=5\" target=\"_blank\">Wiedza z bogatym pakietem doświadczeń - Ekspert - Gastrologia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Medycyna Praktyczna</font>"
+      },
+      {
+        "title": "Nowy najemca w gdyńskim biurowcu. Zadba o zdrowie kobiet - PropertyNews.pl",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjBlVGtpWlBuLV96bzZZd1FVczZJMGtSUFhmRGhTZHFtOGE5ODhhZ1lSMEVVUXdjSXRqTm96M19PS1NmUm1zRFl2ekZzdkZndnNUbDRpcjg0ejlWNUJUbnpoWUJaR3plRzZvbU13YnlkYWhOZUJmT19kMFF1VXRhZ2ZDTFVnbUdCUU1tSXZreXFOUDVsSXN5aldzNUJ2cjlJdjJr?oc=5",
+        "source": "PropertyNews.pl",
+        "publishedAt": "2026-12-17T07:38:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPbjBlVGtpWlBuLV96bzZZd1FVczZJMGtSUFhmRGhTZHFtOGE5ODhhZ1lSMEVVUXdjSXRqTm96M19PS1NmUm1zRFl2ekZzdkZndnNUbDRpcjg0ejlWNUJUbnpoWUJaR3plRzZvbU13YnlkYWhOZUJmT19kMFF1VXRhZ2ZDTFVnbUdCUU1tSXZreXFOUDVsSXN5aldzNUJ2cjlJdjJr?oc=5\" target=\"_blank\">Nowy najemca w gdyńskim biurowcu. Zadba o zdrowie kobiet</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PropertyNews.pl</font>"
+      },
+      {
+        "title": "Pierwszy lek na zespół Retta dostępny w UE. Ale w Polsce trzeba na niego zebrać miliony - TVN24",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTDl4Q2RJZWtteE9EU3ZmTExfZVZFM1V6dktzSDlTZEt3cVZVZUZma1FVbW9hb0tPZVE3dDZUWl95UmpKLWExTFZuTEp5YmVlWGFPVk5HUHhYQjJiam9DM3ZEWlF4NDJpOXBtVG1TdUZUMVNJNHpkYXJRYmNESE4wMmNPZ3hKV2FrZmdJUFVkN19uOG9BdE9JZ1Vzc3hndUhCT2w1OFpNUjlaV0JJMXhFcmZ5bjdJQWlXa2t2UmNBRzE5YjFmT0hvV0NRaDdGMVRnRHg1YQ?oc=5",
+        "source": "TVN24",
+        "publishedAt": "2026-12-17T10:09:11.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi1AFBVV95cUxPTDl4Q2RJZWtteE9EU3ZmTExfZVZFM1V6dktzSDlTZEt3cVZVZUZma1FVbW9hb0tPZVE3dDZUWl95UmpKLWExTFZuTEp5YmVlWGFPVk5HUHhYQjJiam9DM3ZEWlF4NDJpOXBtVG1TdUZUMVNJNHpkYXJRYmNESE4wMmNPZ3hKV2FrZmdJUFVkN19uOG9BdE9JZ1Vzc3hndUhCT2w1OFpNUjlaV0JJMXhFcmZ5bjdJQWlXa2t2UmNBRzE5YjFmT0hvV0NRaDdGMVRnRHg1YQ?oc=5\" target=\"_blank\">Pierwszy lek na zespół Retta dostępny w UE. Ale w Polsce trzeba na niego zebrać miliony</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">TVN24</font>"
+      },
+      {
+        "title": "Ilu ludzi czeka w kolejce w pobliskim SOR, \"polecajka” badań profilaktycznych dla bliskich – nowe funkcje w mojeIKP - Puls Medycyny",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTGFjSjI1Y21ZY21iY0pVNmRCTG94MDI3Z3FHaGZwWjlQN0VLVGFTcjhIdHI1N2FQNTFqZDBuZlVjZUJRYTVkVEhsTWFCMGNQbDJMLVlaX2hyQnBWaU1oYklOXzg1Z2gyZXd2LW5RanlNM2lXbzhFOG1tY0luZ0ZsZkpFRjhnNVNXRXlTZWQzTndZV09qdzF6OHo5bnk0dkhqYzdCc3YyOUNwcnlFRmVPbkR5VXJvUks4SVFkYk85Qy1nM05lU1hhS2QzeEE5VjBjSjFySWJkM3FSZ0d3N0d2cjRSQnhHQm1fNXpOZHR3QWNpdDIzQmctR1Yxelg?oc=5",
+        "source": "Puls Medycyny",
+        "publishedAt": "2026-12-17T10:03:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTGFjSjI1Y21ZY21iY0pVNmRCTG94MDI3Z3FHaGZwWjlQN0VLVGFTcjhIdHI1N2FQNTFqZDBuZlVjZUJRYTVkVEhsTWFCMGNQbDJMLVlaX2hyQnBWaU1oYklOXzg1Z2gyZXd2LW5RanlNM2lXbzhFOG1tY0luZ0ZsZkpFRjhnNVNXRXlTZWQzTndZV09qdzF6OHo5bnk0dkhqYzdCc3YyOUNwcnlFRmVPbkR5VXJvUks4SVFkYk85Qy1nM05lU1hhS2QzeEE5VjBjSjFySWJkM3FSZ0d3N0d2cjRSQnhHQm1fNXpOZHR3QWNpdDIzQmctR1Yxelg?oc=5\" target=\"_blank\">Ilu ludzi czeka w kolejce w pobliskim SOR, \"polecajka” badań profilaktycznych dla bliskich – nowe funkcje w mojeIKP</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Puls Medycyny</font>"
+      },
+      {
+        "title": "Zdrowie jamy ustnej kobiet w ciąży. Singapur ruszył z profilaktyką dla przyszłych matek - Dentonet",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzJ5ZF8zRVVzQlRoeDRjM1ZNRzBqNnJxUmZTLW5HUHEySVA2bWhsZ3lTQjhWUHU3QkZTYmpDTHZTTnpyZnFGSGJiT0Z0T0ZOZVBIMVRNMF9ueDd3c0hsclAwNlpPdUJNRVBHYzFza21WMGNZODdzZlpKOVhtMWo4WFpQd3hCa2U4NXhiT0VvdF9zRlNpZEhfOUhzVXRpbHp4M0ppR3h1TkNQTVZDMGxEZWo1VEo?oc=5",
+        "source": "Dentonet",
+        "publishedAt": "2026-12-17T06:35:21.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzJ5ZF8zRVVzQlRoeDRjM1ZNRzBqNnJxUmZTLW5HUHEySVA2bWhsZ3lTQjhWUHU3QkZTYmpDTHZTTnpyZnFGSGJiT0Z0T0ZOZVBIMVRNMF9ueDd3c0hsclAwNlpPdUJNRVBHYzFza21WMGNZODdzZlpKOVhtMWo4WFpQd3hCa2U4NXhiT0VvdF9zRlNpZEhfOUhzVXRpbHp4M0ppR3h1TkNQTVZDMGxEZWo1VEo?oc=5\" target=\"_blank\">Zdrowie jamy ustnej kobiet w ciąży. Singapur ruszył z profilaktyką dla przyszłych matek</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Dentonet</font>"
+      },
+      {
+        "title": "Optymizm kontra strach przed chorobą. Jak naprawdę dbamy o własne zdrowie? - Next Gazeta.pl",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzRLcENNRFoyaHMxWDE3bkVSVTY2RWZKMjNTbDhGalB6Q2hYVzFFRXB4aFAzZzc4Mkx1Vk1PUENveXh0UDJ0M0VTOW9Ga2tOMnMxa2U3SzZUd3ZnVmRjZTlqT1F4aGxWT2l1WEUyRElmdFc3Uzc4YlcwbmpIeTVkclh5RWd1cEJCdGZuTTcyWHRqY3NlZGVnanVDdm9JSnUxQkNGMmd6dV9jQmtwMGQ2cTFZWnNRdw?oc=5",
+        "source": "Next Gazeta.pl",
+        "publishedAt": "2026-12-17T04:54:16.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxPUzRLcENNRFoyaHMxWDE3bkVSVTY2RWZKMjNTbDhGalB6Q2hYVzFFRXB4aFAzZzc4Mkx1Vk1PUENveXh0UDJ0M0VTOW9Ga2tOMnMxa2U3SzZUd3ZnVmRjZTlqT1F4aGxWT2l1WEUyRElmdFc3Uzc4YlcwbmpIeTVkclh5RWd1cEJCdGZuTTcyWHRqY3NlZGVnanVDdm9JSnUxQkNGMmd6dV9jQmtwMGQ2cTFZWnNRdw?oc=5\" target=\"_blank\">Optymizm kontra strach przed chorobą. Jak naprawdę dbamy o własne zdrowie?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Next Gazeta.pl</font>"
+      },
+      {
+        "title": "Dodatkowe 1,55 mld zł dla NFZ na nadwykonania. Które świadczenia zostaną rozliczone? - Co w Zdrowiu",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1hpVldMWTlKblFoQmFjcG5xNmRUNFZyeU0tVkFMU0JmZTEwbEF4dlBVLVdxUEdhTWtreGV3d194cDNvUFRCTXNVOTFYSFpfUnBBSGxYdUVjQVRMeUtXTXhweEJIM2lueEZaajZnMFYwdE5oT3hURC11ank0bFl2dHlpdExINTNKQkZpYWVZQnFtNjVVZ05ScjBNZVpqbnpPSjNXLS1CcXBrZXJxTDJvVUprUVdEcG0xS2xxdA?oc=5",
+        "source": "Co w Zdrowiu",
+        "publishedAt": "2026-12-17T09:48:02.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxQR1hpVldMWTlKblFoQmFjcG5xNmRUNFZyeU0tVkFMU0JmZTEwbEF4dlBVLVdxUEdhTWtreGV3d194cDNvUFRCTXNVOTFYSFpfUnBBSGxYdUVjQVRMeUtXTXhweEJIM2lueEZaajZnMFYwdE5oT3hURC11ank0bFl2dHlpdExINTNKQkZpYWVZQnFtNjVVZ05ScjBNZVpqbnpPSjNXLS1CcXBrZXJxTDJvVUprUVdEcG0xS2xxdA?oc=5\" target=\"_blank\">Dodatkowe 1,55 mld zł dla NFZ na nadwykonania. Które świadczenia zostaną rozliczone?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Co w Zdrowiu</font>"
+      },
+      {
+        "title": "Mikroplastik w surowicy krwi pacjentów. Naukowcy wiążą go z ciężką chorobą - PoradnikZdrowie.pl",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkprdkI5UVZwMDZQbWlzWDlGMmJZb0FkQjRyYVVnNy1ZZ0dzcHExb3Fja1VfWnZvUGp4cGhfME5ad2VFQk1uMV9LZGlNN3FrRkJtVjRSQkk0cWxINEFrSHg3VHgwTnh1MldabDczWHhhZGI5aEhWRDRwX1dpNXZLNVZCdmVHSWl5WnFkUnhsZ3c2b0Q2WlRSWThsNi1sRzBzemd3WkFxTkFxOVJrUE9fcVVVUHMtRWQ0TmY5dGpITFBrem9RZ3VkME5id084MkE2UWNNU2hDbU1lTU1LY0lja01B?oc=5",
+        "source": "PoradnikZdrowie.pl",
+        "publishedAt": "2026-12-17T07:12:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQWkprdkI5UVZwMDZQbWlzWDlGMmJZb0FkQjRyYVVnNy1ZZ0dzcHExb3Fja1VfWnZvUGp4cGhfME5ad2VFQk1uMV9LZGlNN3FrRkJtVjRSQkk0cWxINEFrSHg3VHgwTnh1MldabDczWHhhZGI5aEhWRDRwX1dpNXZLNVZCdmVHSWl5WnFkUnhsZ3c2b0Q2WlRSWThsNi1sRzBzemd3WkFxTkFxOVJrUE9fcVVVUHMtRWQ0TmY5dGpITFBrem9RZ3VkME5id084MkE2UWNNU2hDbU1lTU1LY0lja01B?oc=5\" target=\"_blank\">Mikroplastik w surowicy krwi pacjentów. Naukowcy wiążą go z ciężką chorobą</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PoradnikZdrowie.pl</font>"
+      },
+      {
+        "title": "Akcja honorowego krwiodawstwa i okazja do zadbania o zdrowie w Skalbmierzu. Efekt współpracy z Narodowym Funduszem Zdrowia - Echo Dnia",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQaElZSlJWTXBzdVZTNE52dmJ3UXkteUVGYlNFVnpLWWRrS3Z6RTJPcUxaRURUb0xJUmExdFFyNmFYQ0kxdXNOY0l5N2t1ZVlYNk5Nb2tld3l2TmRXam9RZ0o4aEhWeVF6MmhodGI2XzFsRTczRmh0MmpKX1c0VTdmWVh6RlZlSWwybkZMYmhwUmNra0oyVHcyVm10MEdfZFNONWZmLXlzYUVIeTVobS1BS0laTlFsaF85c3hWQ1BUTzVZNTAzb1JoR2FSNk9aN1phLW5vRUtKYThSNmVRM2lMMGlYVUZZay1JWnVKRzFnQTdaNUhOUFQySkdDV0hDWDV6Z3pv?oc=5",
+        "source": "Echo Dnia",
+        "publishedAt": "2026-12-17T08:06:02.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMigwJBVV95cUxQaElZSlJWTXBzdVZTNE52dmJ3UXkteUVGYlNFVnpLWWRrS3Z6RTJPcUxaRURUb0xJUmExdFFyNmFYQ0kxdXNOY0l5N2t1ZVlYNk5Nb2tld3l2TmRXam9RZ0o4aEhWeVF6MmhodGI2XzFsRTczRmh0MmpKX1c0VTdmWVh6RlZlSWwybkZMYmhwUmNra0oyVHcyVm10MEdfZFNONWZmLXlzYUVIeTVobS1BS0laTlFsaF85c3hWQ1BUTzVZNTAzb1JoR2FSNk9aN1phLW5vRUtKYThSNmVRM2lMMGlYVUZZay1JWnVKRzFnQTdaNUhOUFQySkdDV0hDWDV6Z3pv?oc=5\" target=\"_blank\">Akcja honorowego krwiodawstwa i okazja do zadbania o zdrowie w Skalbmierzu. Efekt współpracy z Narodowym Funduszem Zdrowia</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Echo Dnia</font>"
+      },
+      {
+        "title": "Uwaga pacjenci! Zmieniła się lokalizacja nocnej i świątecznej opieki zdrowotnej - Białystok Online",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMFFUakhQcXVYQ20zYndaTmhlSlhUWEFraUpSbnJrQkRlbnFNT2FUNjZBT0FHSFhHU1FqZFZuekk5MHFsWS00NFk3SXRQS0RRQkhfLXh3UXRlN3JDb3JCRmRWT1Ewd2h6ZnBXWUtsMDFtdjlVMzB5bXlIYmFhQVdyU1c1WDloTG4ydnJzcE9mRHBJaG1MWFVZZlNYUW5JcXZOVmdHcmhLTWxvLVhacnNhbnNRWTJKM2VEQmdDb3k1aGc0akNMVnNkTl82bFdPdw?oc=5",
+        "source": "Białystok Online",
+        "publishedAt": "2026-12-17T08:33:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizgFBVV95cUxQMFFUakhQcXVYQ20zYndaTmhlSlhUWEFraUpSbnJrQkRlbnFNT2FUNjZBT0FHSFhHU1FqZFZuekk5MHFsWS00NFk3SXRQS0RRQkhfLXh3UXRlN3JDb3JCRmRWT1Ewd2h6ZnBXWUtsMDFtdjlVMzB5bXlIYmFhQVdyU1c1WDloTG4ydnJzcE9mRHBJaG1MWFVZZlNYUW5JcXZOVmdHcmhLTWxvLVhacnNhbnNRWTJKM2VEQmdDb3k1aGc0akNMVnNkTl82bFdPdw?oc=5\" target=\"_blank\">Uwaga pacjenci! Zmieniła się lokalizacja nocnej i świątecznej opieki zdrowotnej</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Białystok Online</font>"
+      }
+    ],
+    "filmy": [
+      {
+        "title": "Szturm na polskie kina. Tłumy na \"Avengers: Doomsday\" - Filmweb",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNODliSWVFcjlvdzhyd2dCZGxPWmlrdU5CLUJvczZMOFIwd3dTUkgtRUtEZU54ZGhqblJDRGFUZ0ZyV0xWLVNhMndua1kxU3UyY0NEdnBZVzRrV2pNRmhvWVgxd0dpT0sycEVWM3pUOWFEeFF1enVWeDNXV3VHQmJRMTZSY19fT19FalhQNUVrMXNXTFBDWExNbDZfUnV6LUY1?oc=5",
+        "source": "Filmweb",
+        "publishedAt": "2026-12-17T07:23:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNODliSWVFcjlvdzhyd2dCZGxPWmlrdU5CLUJvczZMOFIwd3dTUkgtRUtEZU54ZGhqblJDRGFUZ0ZyV0xWLVNhMndua1kxU3UyY0NEdnBZVzRrV2pNRmhvWVgxd0dpT0sycEVWM3pUOWFEeFF1enVWeDNXV3VHQmJRMTZSY19fT19FalhQNUVrMXNXTFBDWExNbDZfUnV6LUY1?oc=5\" target=\"_blank\">Szturm na polskie kina. Tłumy na \"Avengers: Doomsday\"</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Filmweb</font>"
+      },
+      {
+        "title": "„Changer l’eau des fleurs” na czele francuskiego box office’u z wynikiem 862 887 widzów - Sortir à Paris",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUg5ZjB1STVSWXVvNkVzOTUtdzhrU2x0SHVsaG1TMllyRzcwM1BsbDFkVHF3QnhRRHBHQXpZNU8wc0pCVzByaUdWVmxZdXR4d0ZHS21hT280X2JpMF9JSHlNMi0wYUZpOWpfVkY4TTVVRFhoeVJsc0V0bzBSeUxSZ1RxLUdqUTlNYTZnMFkxUVFILWxNamlaaUZvM21PbkZRaWIzYk9rU3V5WG9TZUM2ZlZNbEZUMzlyczMxOWxXbUoxZ2JsaVZSRDZFdG9Vb2Rqd1l3VG1IeFVaWTZldzBn?oc=5",
+        "source": "Sortir à Paris",
+        "publishedAt": "2026-12-17T07:21:22.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRUg5ZjB1STVSWXVvNkVzOTUtdzhrU2x0SHVsaG1TMllyRzcwM1BsbDFkVHF3QnhRRHBHQXpZNU8wc0pCVzByaUdWVmxZdXR4d0ZHS21hT280X2JpMF9JSHlNMi0wYUZpOWpfVkY4TTVVRFhoeVJsc0V0bzBSeUxSZ1RxLUdqUTlNYTZnMFkxUVFILWxNamlaaUZvM21PbkZRaWIzYk9rU3V5WG9TZUM2ZlZNbEZUMzlyczMxOWxXbUoxZ2JsaVZSRDZFdG9Vb2Rqd1l3VG1IeFVaWTZldzBn?oc=5\" target=\"_blank\">„Changer l’eau des fleurs” na czele francuskiego box office’u z wynikiem 862 887 widzów</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Sortir à Paris</font>"
+      },
+      {
+        "title": "Nowy album z serii Asteriks ukaże się w październiku 2027 - Polska Agencja Prasowa SA",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUZjb0NSQmNGaW91YUJ2c0swLXpGcUVZV0F2RDJJa1k4YWlGUGhxTTY2V0JvTDFxNXFtazEtbFVvLWxWMXVsQ3lGcGp3REk0eVdxS1k4QmVxMVQ0WlY0TnN4aEZaNkU2R1JsNEJGRlhjV0FSS0FydzJaaU00M3RXS2w5dmYtZlI1d0lNbWJrcw?oc=5",
+        "source": "Polska Agencja Prasowa SA",
+        "publishedAt": "2026-12-17T08:11:13.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPTUZjb0NSQmNGaW91YUJ2c0swLXpGcUVZV0F2RDJJa1k4YWlGUGhxTTY2V0JvTDFxNXFtazEtbFVvLWxWMXVsQ3lGcGp3REk0eVdxS1k4QmVxMVQ0WlY0TnN4aEZaNkU2R1JsNEJGRlhjV0FSS0FydzJaaU00M3RXS2w5dmYtZlI1d0lNbWJrcw?oc=5\" target=\"_blank\">Nowy album z serii Asteriks ukaże się w październiku 2027</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Polska Agencja Prasowa SA</font>"
+      },
+      {
+        "title": "Liczba wyszukiwań frazy „Doomsday Refund” w Google szybuje w górę - wczesne recenzje odbierają fanom wiarę w najnowszy film MCU - IGN Polska",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdHFmb0RuYkVZeDZ4NkhoZjI2UFVGMENNTDgzSWdLNk5FR2kyYk5PUFpKTVVnVHdkOHdUN3ZFc19aUUhHYnprc0J4dndGYjFvUTB5NnZCRlR4SmY4eVJkVFYyTENHbkRudmVfSy02YjdEaUhTajB1TTNWaE11c2l5b2hmdmxXSmtGX0VTU1RZRThzbFBycmlWb2d1WHNmWmY3R3pyQi1XZlpheWlLSlMwNzFiQzBobGVXY1Q2Q3J3Q2lJal9tMTFEZTdTYVVQQnkwcHBtQTZWX1NKX2s?oc=5",
+        "source": "IGN Polska",
+        "publishedAt": "2026-12-17T08:46:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdHFmb0RuYkVZeDZ4NkhoZjI2UFVGMENNTDgzSWdLNk5FR2kyYk5PUFpKTVVnVHdkOHdUN3ZFc19aUUhHYnprc0J4dndGYjFvUTB5NnZCRlR4SmY4eVJkVFYyTENHbkRudmVfSy02YjdEaUhTajB1TTNWaE11c2l5b2hmdmxXSmtGX0VTU1RZRThzbFBycmlWb2d1WHNmWmY3R3pyQi1XZlpheWlLSlMwNzFiQzBobGVXY1Q2Q3J3Q2lJal9tMTFEZTdTYVVQQnkwcHBtQTZWX1NKX2s?oc=5\" target=\"_blank\">Liczba wyszukiwań frazy „Doomsday Refund” w Google szybuje w górę - wczesne recenzje odbierają fanom wiarę w najnowszy film MCU</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN Polska</font>"
+      },
+      {
+        "title": "Buddy w Rynku Jeżyckim - Poznań Nasze Miasto",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJaVVJVHYzQkdiNk9maUpMd0hjYmk0UGFMLUpQcTIyZ3hlVENMaTRMbUJWTVFScHY3MVNQTlI1RHc4bElHYnhsaDh0TUFJX3lIQkNrc3B2d2pWN0FxNUJB?oc=5",
+        "source": "Poznań Nasze Miasto",
+        "publishedAt": "2026-12-17T00:39:03.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJaVVJVHYzQkdiNk9maUpMd0hjYmk0UGFMLUpQcTIyZ3hlVENMaTRMbUJWTVFScHY3MVNQTlI1RHc4bElHYnhsaDh0TUFJX3lIQkNrc3B2d2pWN0FxNUJB?oc=5\" target=\"_blank\">Buddy w Rynku Jeżyckim</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Poznań Nasze Miasto</font>"
+      },
+      {
+        "title": "Gwiazdy \"Avengers: Doomsday\" tłumaczą film Gwyneth Paltrow - Filmweb",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1RqX1pyZndNYmRZcU1ZMkJ4VDAzR2Z0ckcybTVXbmg3T3NTcmZlWWJpWnFnaFkwNjhsOHpJTXppSDJvV0xDd1EyZEVvazJhR1RtUTZOQkdQZnlNWTR2eUl1U0daNE51aXlRMURtNG84VzRHRmQyd2ZRQnM4V210cVpIN3I2RjlBQW9oNjZGREpTZGRHV0JjOFpLUWJNcmRiMmRIcklKcjNSMFA0VGc?oc=5",
+        "source": "Filmweb",
+        "publishedAt": "2026-12-17T07:23:55.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQa1RqX1pyZndNYmRZcU1ZMkJ4VDAzR2Z0ckcybTVXbmg3T3NTcmZlWWJpWnFnaFkwNjhsOHpJTXppSDJvV0xDd1EyZEVvazJhR1RtUTZOQkdQZnlNWTR2eUl1U0daNE51aXlRMURtNG84VzRHRmQyd2ZRQnM4V210cVpIN3I2RjlBQW9oNjZGREpTZGRHV0JjOFpLUWJNcmRiMmRIcklKcjNSMFA0VGc?oc=5\" target=\"_blank\">Gwiazdy \"Avengers: Doomsday\" tłumaczą film Gwyneth Paltrow</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Filmweb</font>"
+      },
+      {
+        "title": "Universal jako pierwsze studio przekroczyło magiczną granicę wpływów. Co za sukces! - PPE",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWpFdjFvczlLQzBBUV9hZUk1dmIyREMwZGlIeWwzZjBNT2d3YWI2bDI0TlZZMU92RTNwQVpNMHhBY3pJSFNoSWN4WkFkYmtGdk52U2ZyM3pqcGQ5bDZnZnN1ZlV4eE5wWkNxd3N0dEZvZ2tOYmlKRXBiWi1tbjY2emtUcnVScTI2NjJvTEp1Q1VkODJCYWRwVXlCLTZfUGl0TC1KbEtPWGJYMXNYZnJJaUU5TUJBVVlC?oc=5",
+        "source": "PPE",
+        "publishedAt": "2026-12-16T18:31:40.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbWpFdjFvczlLQzBBUV9hZUk1dmIyREMwZGlIeWwzZjBNT2d3YWI2bDI0TlZZMU92RTNwQVpNMHhBY3pJSFNoSWN4WkFkYmtGdk52U2ZyM3pqcGQ5bDZnZnN1ZlV4eE5wWkNxd3N0dEZvZ2tOYmlKRXBiWi1tbjY2emtUcnVScTI2NjJvTEp1Q1VkODJCYWRwVXlCLTZfUGl0TC1KbEtPWGJYMXNYZnJJaUU5TUJBVVlC?oc=5\" target=\"_blank\">Universal jako pierwsze studio przekroczyło magiczną granicę wpływów. Co za sukces!</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">PPE</font>"
+      },
+      {
+        "title": "Finał epickiego science fiction bez szans na sukces? Film kosztował tyle, że musi zarobić ponad 700 mln dolarów - Gram.pl",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVUhkNDR3WHNhMjhMckJDLW9ZRktGOTFZSnRpZzVtX0twams1UG14MGc3bmtaVWFoYWh4SkZzNTdkVEJkcFB4a2U2b291VGpDeml4WWVpcjBWd2EtSVQzUDRpZVo5dU9vU0hPV2x4Ym5SZFZWNVZfX25pUHFlSVBFVG1JcFpWUnFSTmpwbWdlMjBYbU1VWHFSVWtTNVRqQ3drVmtDWERxWEdtS19KTElCaFFpNlR2M1NzUXJiclZ2ZkpHaGt1eVd6Zy00NVJfb2s?oc=5",
+        "source": "Gram.pl",
+        "publishedAt": "2026-12-16T12:00:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxQVUhkNDR3WHNhMjhMckJDLW9ZRktGOTFZSnRpZzVtX0twams1UG14MGc3bmtaVWFoYWh4SkZzNTdkVEJkcFB4a2U2b291VGpDeml4WWVpcjBWd2EtSVQzUDRpZVo5dU9vU0hPV2x4Ym5SZFZWNVZfX25pUHFlSVBFVG1JcFpWUnFSTmpwbWdlMjBYbU1VWHFSVWtTNVRqQ3drVmtDWERxWEdtS19KTElCaFFpNlR2M1NzUXJiclZ2ZkpHaGt1eVd6Zy00NVJfb2s?oc=5\" target=\"_blank\">Finał epickiego science fiction bez szans na sukces? Film kosztował tyle, że musi zarobić ponad 700 mln dolarów</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Gram.pl</font>"
+      },
+      {
+        "title": "Program tv dla The Office PL 3 , sezon 3, odc. 7 - Pilot WP",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzczenN2MmhrQkxPWU9VWi0tLW5rNVh4WDlSYWRJcG9JSHRwRjEwXzg0ZTdyQ3ItdUxZQ2JfTnhYQmQ0QjREZ2poZFNRYXZKWFpOdDJUSkFLRTY3aDlobVB3cHROSS1PTHBaN1Q2WVUtMW0zNUJ5cF9LdmItR1pKQ1lhNWlpYWVqLVZYX1pfUQ?oc=5",
+        "source": "Pilot WP",
+        "publishedAt": "2026-12-17T08:40:03.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOZzczenN2MmhrQkxPWU9VWi0tLW5rNVh4WDlSYWRJcG9JSHRwRjEwXzg0ZTdyQ3ItdUxZQ2JfTnhYQmQ0QjREZ2poZFNRYXZKWFpOdDJUSkFLRTY3aDlobVB3cHROSS1PTHBaN1Q2WVUtMW0zNUJ5cF9LdmItR1pKQ1lhNWlpYWVqLVZYX1pfUQ?oc=5\" target=\"_blank\">Program tv dla The Office PL 3 , sezon 3, odc. 7</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Pilot WP</font>"
+      },
+      {
+        "title": "Filmy wietnamskie tracą popularność w kasach biletowych. - Vietnam.vn",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8tZlJEY084YndjeVNaREMybG1sYTdmS08zN0ZQUjJYNDJJTlJOa19LclRxSmZuYk1VMHgwMzJkOVF3My1vV055R1Z5dEJ1a3BjUEM0XzZpenZrX3FHbkhCVERfaElkclgxV0tZcC1kWEw?oc=5",
+        "source": "Vietnam.vn",
+        "publishedAt": "2026-12-17T07:20:48.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE8tZlJEY084YndjeVNaREMybG1sYTdmS08zN0ZQUjJYNDJJTlJOa19LclRxSmZuYk1VMHgwMzJkOVF3My1vV055R1Z5dEJ1a3BjUEM0XzZpenZrX3FHbkhCVERfaElkclgxV0tZcC1kWEw?oc=5\" target=\"_blank\">Filmy wietnamskie tracą popularność w kasach biletowych.</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Vietnam.vn</font>"
+      },
+      {
+        "title": "Avengers: Doomsday pod lupą Wall Street. Marka \"Marvel\" będzie coraz słabsza? - naEKRANIE.pl",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPbFdtQWVUTHg5SEVpQnBqUWZsWWRqUTUyV242MnVscWpMT2ZxWjBmQ0RHYWZMQjdCN0h1UWtQUEJ0STlOVllhSzhqSVhfT2dOaUlFWlFJckRZdXJuQzZqaWtUWF9NZkl2dFR0SjA0bU5SU25nUERDdHFocWp1aXNYZHZNV3p2X24zUWZHbU8wTUtaaWoxUnhwZzZxSlVZa2R4R0E?oc=5",
+        "source": "naEKRANIE.pl",
+        "publishedAt": "2026-12-16T14:04:25.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPbFdtQWVUTHg5SEVpQnBqUWZsWWRqUTUyV242MnVscWpMT2ZxWjBmQ0RHYWZMQjdCN0h1UWtQUEJ0STlOVllhSzhqSVhfT2dOaUlFWlFJckRZdXJuQzZqaWtUWF9NZkl2dFR0SjA0bU5SU25nUERDdHFocWp1aXNYZHZNV3p2X24zUWZHbU8wTUtaaWoxUnhwZzZxSlVZa2R4R0E?oc=5\" target=\"_blank\">Avengers: Doomsday pod lupą Wall Street. Marka \"Marvel\" będzie coraz słabsza?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">naEKRANIE.pl</font>"
+      },
+      {
+        "title": "Czym jest Infinity Vision i czy warto zaprzątać sobie nim głowę przed Avengers: Doomsday? - IGN Polska",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1VpTDN1U0ZHaTlCQjlsTnBGWVpvV25qY3FzekxkX2JEMG5EcGFaVE1jZ1FLUVlnTFhocnhXU1N4VEUyNkRGY2RJRm1qZnFqTXlCS3Baa2JIU3dKaDlwZkkzYnQ4TjlZdUxIbmExLUhrc25lNUpwS2QzOWxyYUtzY3dtRS0tNkJZUG43c0x2aWJwbmxWRjE5Q29Fd1ZJcThVanY2NUU4UE5wNXNfX0g1WEIxckx3TDNVWjZTQWpaUDJEbmVXZVpBQTZR?oc=5",
+        "source": "IGN Polska",
+        "publishedAt": "2026-12-16T21:44:00.000Z",
+        "summary": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQY1VpTDN1U0ZHaTlCQjlsTnBGWVpvV25qY3FzekxkX2JEMG5EcGFaVE1jZ1FLUVlnTFhocnhXU1N4VEUyNkRGY2RJRm1qZnFqTXlCS3Baa2JIU3dKaDlwZkkzYnQ4TjlZdUxIbmExLUhrc25lNUpwS2QzOWxyYUtzY3dtRS0tNkJZUG43c0x2aWJwbmxWRjE5Q29Fd1ZJcThVanY2NUU4UE5wNXNfX0g1WEIxckx3TDNVWjZTQWpaUDJEbmVXZVpBQTZR?oc=5\" target=\"_blank\">Czym jest Infinity Vision i czy warto zaprzątać sobie nim głowę przed Avengers: Doomsday?</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">IGN Polska</font>"
+      }
+    ]
+  }
+}
